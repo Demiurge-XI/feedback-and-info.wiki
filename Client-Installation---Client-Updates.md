@@ -2,7 +2,7 @@
 
 * Step 2.<br>Select "Check Files" but and then "Final Fantasy XI" don't begin yet. If an installer window comes up, just cancel it.
 
-[[Select_The_Right_One.jpg|alt=step_2|height=value|width=value]]
+[[Setup_Step_2.jpg|alt=step_2|width=320|height=241]]
 <br>
 
 * Step 3.<br>Browse into your FFXI install directory, will look something like
@@ -10,7 +10,7 @@ Code:
 \PlayOnline\SquareEnix\FINAL FANTASY XI
 Now browse into ROM, then into a directory just named the number 0
 
-[[Select_The_Right_One.jpg|alt=step_3|height=value|width=value]]
+[[Setup_Step_3.jpg|alt=step_3|width=640|height=210]]
 <br>
 
 * Step 4.<br>Delete, yes DELETE, 0.dat (again, that is a zero)
