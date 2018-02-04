@@ -1,5 +1,4 @@
 # Demiurge Player Wiki : <br> Main index of stuff
-<br>
 
 ***
 
