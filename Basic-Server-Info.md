@@ -1,3 +1,13 @@
+# Server address (both game and website):
+* demiurge.pw
+
+***
+
+# Discord:
+* https://discord.gg/SSU3HMq
+
+***
+
 # Settings and config options changed from defaults:
 
 * Gobbiebag/Mog Safe/etc 80 slots. All Wardrobes enabled.
