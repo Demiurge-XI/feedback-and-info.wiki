@@ -5,6 +5,7 @@
 ## Important information
 
 * [[Basic Server Info]]
+* [[Server Rules]]
 * [[Record of Server Modifications]]
 * [[List of known minor issues (don't report these)]]
 
