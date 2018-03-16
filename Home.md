@@ -14,6 +14,7 @@
 
 ### Getting Started
 * [[Client Installation / Client Updates]]
+* [[Configuring your client launcher (Ashita or Windower)]]
 
 ### Player Guides (Guides written by players, for players)
 * [[Reporting bugs]]
