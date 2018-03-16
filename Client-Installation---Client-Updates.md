@@ -1,3 +1,4 @@
+## Client patch steps (using POL)
 * Step 1.<br>Open playonline viewer (NOT ashita/windower - open POL directly).
 
 * Step 2.<br>Select "Check Files" but and then "Final Fantasy XI" don't begin yet. If an installer window comes up, just cancel it.
@@ -19,3 +20,7 @@ Now browse into ROM, then into a directory just named the number 0
 
 **DISCLAIMER: Removing rom/0/0.dat has worked for thousands of people without issue. Not all files get found and replaced by the updater process, so do not listen to anyone telling you to delete a different file. These instructions have always worked if they were followed correctly. I cannot be held responsible if you screw up your client and have to reinstall from scratch. :)**
 
+
+## ROM Sets
+
+If you are looking for the ROM sets, please visit [this page for the most recent files](http://9994.jumpingcrab.com/xi.html)
