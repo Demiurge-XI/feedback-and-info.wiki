@@ -10,4 +10,5 @@
 * UNLOCK_OUTPOST_WARPS = 2
 * EXPLORER_MOOGLE_LEVELCAP = 1
 * Augmented starting rings
+  * For more information on the augments [go here](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Player-Guide:--Custom-Items-and-Equipment)
 * subjob to mainjob ratio of 2/3 instead of 1/2 (applies to pets and monsters too)
