@@ -3,6 +3,7 @@
 * You can level all crafts to 60, and then have 40 skill ranks to level beyond. 
   * For example you could level one craft to 100 (60 + 40 = 100). 
 * You will need to turn in items to accumulate guild points in order to buy your snazzy smocks and other crafting accessories. 
+* The skill up rates for crafting has been adjusted from the DSP default (2.5) to an even 3.0
 
 
 ### Items of note
