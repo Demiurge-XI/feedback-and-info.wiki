@@ -9,7 +9,7 @@
 ### Items of note
 
 **Crafts**
-* Currently **Fishing** works in DSPT, but you cannot gain skill ups.
+* Currently **Fishing** works in DSP, but you cannot gain skill ups.
 * **Synergy** isn't implemented at this time. 
 
 **Hobbies**
