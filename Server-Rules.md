@@ -13,11 +13,11 @@ Wallhacking to reach NMs is also not OK (in any form) and our base movement on t
 ### Multi-boxing Limits
 As of MAR-17-2018
 
-Q. How many accounts can I have?
-A. Infinity accounts.  On each of these accounts there is a limit to content ids (or characters). You can only have up-to three characters on an account. This limit is to help avoid a known bug with having more than three characters on an account. 
+**Q.** How many accounts can I have? <br>
+**A.** Infinity accounts.  On each of these accounts there is a limit to content ids (or characters). You can only have up-to three characters on an account. This limit is to help avoid a known bug with having more than three characters on an account. 
 
-Q. Is there a limit to how many accounts I can have logged in? 
-A.  Not at this time. But some information that you should be aware of. 
+**Q.** Is there a limit to how many accounts I can have logged in? <br>
+**A.** Not at this time. But some information that you should be aware of. 
 
 Generally other servers may have a no multi-boxing policy with regards to Dyna or Limbus. This due the coding of how map servers are handled on DSP. 
 
