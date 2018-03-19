@@ -1,3 +1,16 @@
+## Client Installation
+If you need help or are looking for installation assistance, please visit the [DSP Client Install Guide](https://wiki.dspt.info/index.php/Configuring_Your_Client)
+
+Basic outline of steps include
+* Installing the game from the CDs or the online install file
+* Updating the game files for the first time
+* Preforming the Check Files on FFXI (not PoL) and patching
+* Setting up a way to connect to the server via [Ashita or Windower](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Configuring-your-client-launcher-(Ashita-or-Windower)) 
+* Downloading your copy of the xiloader. 
+  * Making sure you have installed the MSVC 2015 Runtimes x86 version for the xiloader
+
+You may also run into some errors if this is your first time. So make sure you check the [DSP Client Install Guide](https://wiki.dspt.info/index.php/Configuring_Your_Client#Common_Errors) for the three Dynamic Link Library files listed.  Chances are if Windower or Ashita are not working and you have already used the **r-click** -> **run as admin** steps, you may need the three **.dll** files found in the Common Errors section of the linked page. 
+
 ## Client patch steps (using POL)
 * Step 1.<br>Open playonline viewer (NOT ashita/windower - open POL directly).
 
