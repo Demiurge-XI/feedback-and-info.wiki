@@ -10,5 +10,5 @@ This is a redundant list of the known issues [listed in Discord](https://discord
 
 **Crafting** (03/08/2018)
 * For guild points, take care when trading. 
-  * They WILL take excess items without crediting you if the items go beyond your daily limit or you mix items that aren't excepted with those that are.
+  * They WILL take excess items without crediting you if the items go beyond your daily limit or you mix items that aren't accepted with those that are.
 
