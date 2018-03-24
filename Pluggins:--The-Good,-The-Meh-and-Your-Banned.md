@@ -1,7 +1,7 @@
-These are the specific pluggins that have been talked about in discord and the conversations surrounding them. Please make sure that you review the [rules about pluggins](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Server-Rules#launcher-pluggins) as well. 
+These are the specific plugins that have been talked about in discord and the conversations surrounding them. Please make sure that you review the [rules about plugins](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Server-Rules#launcher-plugins) as well. 
 
 ### Crafty
-**What it does:** Crafty basically a handy crafting tool that learns a craft you done, then get it to repeat for you (more effective than repeater for crafting)
+**What it does:** Crafty is basically a handy crafting tool that learns a craft you've done, then gets it to repeat for you (more effective than Repeater for crafting)
 
 **The Conversation:**
 [7:13 PM] TeoTwawki: 3 things:
@@ -13,7 +13,7 @@ These are the specific pluggins that have been talked about in discord and the c
 
 
 ### Repeater 
-**What it does:** Repeater repeats a command or macro line, so e.g. /lastsmyth you can set it to cycle on a certain time frame
+**What it does:** Repeater repeats a command or macro line, so e.g. /lastsynth you can set it to cycle on a certain time frame
 
 **The Conversation:**
 [7:13 PM] TeoTwawki: 3 things:
