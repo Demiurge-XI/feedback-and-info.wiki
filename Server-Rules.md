@@ -1,7 +1,11 @@
 ### Launcher Plugins
 
-Regarding plugins, addons,  and other 3rd party tools:
-These will be judged on a case by case basis. If it seems like cheating, it probably is. "I didn't know" is not a valid defense if what you are doing impacts server stability or alters the gameplay experience of others. Forcing doors open in the client is allowed with this drawback: if your sequence breaks you do so at your own risk. Teo will NOT assist you if the reason you are stuck is because you skipped something.
+Regarding plugins, addons, and other 3rd party tools:
+These will be judged on a case by case basis. If it seems like cheating, it probably is. 
+
+"I didn't know" is not a valid defense if what you are doing impacts server stability or alters the gameplay experience of others. Forcing doors open in the client is allowed with this drawback: if your sequence breaks you do so at your own risk. Teo will NOT assist you if the reason you are stuck is because you skipped something.
+
+Current discussions about specific pluggins can be found [here](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Pluggins:--The-Good,-The-Meh-and-Your-Banned).
 
 ***
 ### PoS and Wallhacking 
