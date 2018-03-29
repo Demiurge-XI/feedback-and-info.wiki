@@ -1,0 +1,5 @@
+*"Serve the public trust"
+*"Protect the innocent"
+*"Uphold the law"
+*"Never Oppose Lead GMs and Senior GMs"
+*"Always obey TeoTwawki"
