@@ -18,4 +18,4 @@ _as a result running certain 3rd party tools/addons/plugins may result in player
 * cmbSkill and cmbDelay adjustments to fix mob multi attack and zero delay issues.
 * Increased spawn rate, and reduced cool down time of lottery spawns that use the new global wrapper in darkstar (when cooldown is >= than 30 min). Mobs not yet using the wrapper are unaffected (these were already adjusted in a previous update). Will need to revise existing long repop lottery spawned NMs as they are converted.
 * Made guild ~~slaves~~ NPCs work 24/7/365. No more holidays or days off. 
-* Made everyone starts with a subjob, since new people were forgetting to set one.
+* Made everyone start with a subjob, since new people were forgetting to set one.
