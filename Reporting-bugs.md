@@ -16,7 +16,7 @@ Unique issues to Demiurge can be found [here](https://github.com/Demiurge-DSP/fe
 
 ### Is this an issue with retail data vs. server era code?
 
-For general issues, something to note is that the overall goal of DSP is to have [Final Fantasy XI with the Zilart Expansion](https://forums.dspt.info/viewtopic.php?f=3&t=5). This is important when you are looking at a WIKI page as most current FFXI wiki pages are diplaying details and changes for the current retail version of the game. You may need to check the WIKI's history page for details around the server's "Era" or game expansion time-frame. This is a good first step for situations such as quests not working. 
+For general issues, something to note is that Darkstar Project (or DSP for short) is not up to date with all the changes retail has had over the years, and much of the existing DSP code is tailored to an older era. This is important when you are looking at a WIKI page as most current FFXI wiki pages are displaying details and changes for the current retail version of the game. If the quest is not matching modern retail, this would need to be updated in DSP itself. You may need to check the WIKI's history page for details around the server's "Era" or game expansion time-frame. This is a good first step for situations such as quests not working. 
 
 1. Locate the _Edit_ button on the Wiki Page and click the down arrow to expand the options menu
 2. Select _History_ from the sub menu. 
@@ -45,7 +45,7 @@ The key thing to note is that the Admins expect that you follow the instructions
 REPLACE THIS TEXT 
 ```
 * Fill in the details about what you are reporting by replacing "REPLACE THIS TEXT" and inserting the details. 
-* In this next section, make sure you add the appropriate checkmarks by replacing the space between [ & ] so that it looks like [x] and not like [ x ] or [x ]. 
+* In this next section, make sure you add the appropriate checkmarks by replacing the space between [ & ] so that it looks like [x] and not like [ x ] or [x ]. Alternatively, you make click the check-boxes with your mouse after submitting the issue and github will update the post for you.
 
 ```
 <!-- BUT NOT THIS TEXT
