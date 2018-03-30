@@ -38,7 +38,7 @@ _*Settings subject to change after player feedback._
 * Currently hosted on a Virtual machine generously provided by Whasf, on the same hardware the Official DarkStar Classic Server lives on.
 
 ## Important notes/Plans/content:
-* This is not a true "era locked" server. Our reason for being 75 cap is the serious lack of content for levels beyond 75.
+* This is not strictly a true "era locked" server. Our reason for being 75 cap is the serious lack of content for levels beyond 75.
 * We presently run: Zilart+CoP+ACP, 75 cap, very minimal custom. And if it works in DSP in those expansions it works here. Abyssea is not planned.
 * Work needs to happen in DSP to get more of ToAU and WoTG working before we enable them. Also the other 2 mini expansions (ACP is 90% done already).
 * Seekers and Rhapsodies: We'll discuss it when it actually exists in the Darkstar Project. Teo dislikes itemLevel gear though, so its rather doubtful even then.
