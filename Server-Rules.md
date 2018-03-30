@@ -10,7 +10,7 @@ Current discussions about specific pluggins can be found [here](https://github.c
 ***
 ### PoS and Wallhacking 
 
-Wallhacking to reach NMs is also not OK (in any form) and our base movement on this server is already very high - do not waste my time making me deal with position or speed cheats please.
+Wallhacking to reach NMs is also not OK (in any form) and our base movement on this server is already very high - do not waste precious dev time making us deal with position or speed cheats please.
 
 
 ***
