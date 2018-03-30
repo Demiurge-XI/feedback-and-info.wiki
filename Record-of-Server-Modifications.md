@@ -19,3 +19,5 @@ _as a result running certain 3rd party tools/addons/plugins may result in player
 * Increased spawn rate, and reduced cool down time of lottery spawns that use the new global wrapper in darkstar (when cooldown is >= than 30 min). Mobs not yet using the wrapper are unaffected (these were already adjusted in a previous update). Will need to revise existing long repop lottery spawned NMs as they are converted.
 * Made guild ~~slaves~~ NPCs work 24/7/365. No more holidays or days off. 
 * Made everyone start with a subjob, since new people were forgetting to set one.
+* Field/Worker gear set now alters both break rate and "found nothing" rate.
+  * This update also adjusted the base rates for these two HELM events.
