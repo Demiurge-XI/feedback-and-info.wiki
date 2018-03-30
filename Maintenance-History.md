@@ -11,7 +11,7 @@ This is a record of the past Maintenance schedule and some basic info on what wa
 * Reason: 
   * Fixed magic burst multiplier defaulting to 0
   * Adjustments made for mob magic evasion; some mobs basically had no magic evasion at all
-  * Subjob QoL; A default subjob was added for all new players by default. Stop by a Moogle to change the sub to something else. 
+  * Subjob QoL; A default subjob was added for all newly created characters. Stop by a Moogle to change the sub to something else. 
 
 
 ### MAR-17-2018 
