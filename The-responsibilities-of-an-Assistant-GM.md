@@ -1,1 +1,10 @@
-**Teo will edit this page himself, when he actually has GMs**
+## Abilities
+* As an *assistant GM* you are "read only" don't have any power to make changes to any data. You can check a players mission status, current mission, key item, etc. But you can change none of those things. 
+* You have no protection from agro, no ability to teleport yourself or other players, no ability to create or remove items or gil.
+
+## Expectations
+* Investigate bug reports: determine if player missed a step of a Quest/Mission, confirm player has the required keyitems/items/completed cut scenes, ensure player hasn't mixed up "Davoi Report" with "Infiltrate Davoi".
+* An assistant GM also performs many of the same functions as a mentor, and is thus expected to be at least somewhat knowledgable about the game and how it is played, able to direct players to the proper resources to answer questions such as the wiki(s), or ffxiah.
+
+## Other
+* Mentor mode is automatically unlocked for Assistant GMs. Instead of the GM icon, you may toggle the giant letter M on and off.
