@@ -5,6 +5,8 @@ _Note: all drop rates are before accounting for Treasure Hunter bonuses. Treasur
 ### Talking Tree
 **Jugner Forest**
 
+LV: 30-33
+
 Item Name | Drop Chance
 :---------|:---------:
 Dryad Root | 26%
@@ -15,8 +17,23 @@ How to find: Timed pop
 
 ***
 
+### Mega Fungus
+**Jugner Forest**
+
+LV: Impossible to Gauge!
+
+Item Name | Drop Chance
+:---------|:---------:
+??? | ???
+
+How to find: Lottery off Talking Tree
+
+***
+
 ### Fire Dwagon
 **Riverne Site A**
+
+LV: 47-49
 
 Item Name | Drop Chance
 :---------|:---------:
@@ -30,6 +47,8 @@ How to find: Timed pop
 
 ### Earth Dwagon
 **Riverne Site B**
+
+LV: 57-59
 
 Item Name | Drop Chance
 :---------|:---------:
@@ -45,6 +64,8 @@ How to find: Timed pop
 
 ### Wind Dwagon 
 **Dwagons' Awery (not the actual spelling of this zone!)**
+
+LV: 77-79
 
 Item Name | Drop Chance
 :---------|:---------:
@@ -65,6 +86,8 @@ How to find:
 ### Fishy Mithra
 **West Ronfaure, East Ronfaure, North Gustaberg**  
 **South Gustaberg, West Sarutabaruta, East Sarutabaruta**
+
+LV: ???
 
 Item Name | Drop Chance
 :---------|:---------:
