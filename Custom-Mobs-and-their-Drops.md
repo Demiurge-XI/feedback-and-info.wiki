@@ -1,4 +1,6 @@
-_Note: all drop rates are before accounting for Treasure Hunter bonuses. Treasure Hunter **does** apply._
+_Note1: all drop rates are before accounting for Treasure Hunter bonuses. Treasure Hunter **does** apply._
+
+_Note2: items dropped and the rates at which they drop are subject to future revision as server population grows._
 
 ***
 
