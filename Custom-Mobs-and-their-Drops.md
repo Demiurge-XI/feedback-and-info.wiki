@@ -87,7 +87,7 @@ How to find:
 **West Ronfaure, East Ronfaure, North Gustaberg**  
 **South Gustaberg, West Sarutabaruta, East Sarutabaruta**
 
-LV: ???
+LV: Impossible to Gauge!
 
 Item Name | Drop Chance
 :---------|:---------:
