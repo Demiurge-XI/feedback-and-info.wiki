@@ -71,7 +71,7 @@ Item Name | Drop Chance
 :---------|:---------:
 Dragon Blood | 50%
 Dragon Talon | 12%
-Dragon Meat | 6%
+Dragon Meat (*veal?!*) | 6%
 Dragon Scale | 8%
 Dragon Bone | 3%
 Dragon Talon | 2%
