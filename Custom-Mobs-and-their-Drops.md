@@ -1,3 +1,7 @@
+_Note: all drop rates are before accounting for Treasure Hunter bonuses. Treasure Hunter **does** apply._
+
+***
+
 ### Talking Tree
 **Jugner Forest**
 
