@@ -19,7 +19,7 @@ How to find: Timed pop
 
 ***
 
-### Mega Fungus
+### MegaloCordyceps
 **Jugner Forest**
 
 LV: Impossible to Gauge!
@@ -29,6 +29,19 @@ Item Name | Drop Chance
 ??? | ???
 
 How to find: Lottery off Talking Tree
+
+***
+
+### Orcish Mudder
+**Ghelsba Outpost**
+
+LV: Impossible to Gauge!
+
+Item Name | Drop Chance
+:---------|:---------:
+??? | ???
+
+How to find: Timed spawn near ?-?
 
 ***
 
