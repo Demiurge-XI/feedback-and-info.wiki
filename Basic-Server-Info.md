@@ -23,6 +23,8 @@
 * `ALL_MAPS` = 1
 * `UNLOCK_OUTPOST_WARPS` = 2
 * `EXPLORER_MOOGLE_LEVELCAP` = 1 (can move between starting towns freely)
+* **Many other settings, including [crafting myths like direction](https://github.com/DarkstarProject/darkstar/blob/master/conf/map_darkstar.conf#L109) are unchanged from DSP defaults.**
+
 
 _*Settings subject to change after player feedback._
 
