@@ -21,7 +21,7 @@
 ### Player Guides (Guides written by players, for players)
 * [[Reporting bugs]]
 * [[Getting along with other players]]
-* placeholder
+* [[Crafting Guides]]
 
 ### GM Guides (**Public** Guides written by GMs, for GMs)
 * [[The responsibilities of an Assistant GM]]
