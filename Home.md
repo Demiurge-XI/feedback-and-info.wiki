@@ -22,6 +22,7 @@
 * [[Reporting bugs]]
 * [[Getting along with other players]]
 * [[Crafting Guides]]
+* [EXP Solo, Duo and Party Camp Suggestions](https://github.com/Demiurge-DSP/feedback-and-info/wiki/EXP---Solo,-Duo-and-Party-Camp-Suggestions)
 
 ### GM Guides (**Public** Guides written by GMs, for GMs)
 * [[The responsibilities of an Assistant GM]]
