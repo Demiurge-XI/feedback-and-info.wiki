@@ -17,7 +17,7 @@ The following books are in game.  Take note that not all pages and levels of mob
 ## Solo Camps 
 _Suggested Levels &raquo; Zone &raquo; Target &raquo; Tips, Notes, Book Page (if any), other._
 
-** 1 - 10**
+**1 - 10**
 * Any starting zone should have mobs you can chain and also level with books.  You will likely be soloing to about 13 but you can start doing Sync parties at 10. 
 
 **10 - 20**
