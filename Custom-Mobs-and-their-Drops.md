@@ -15,7 +15,7 @@ Dryad Root | 26%
 Mistletoe | 20%
 Puffball | 5%
 
-How to find: Timed pop
+How to find: Timed pop. 
 
 ***
 
@@ -26,7 +26,7 @@ LV: Impossible to Gauge!
 
 Item Name | Drop Chance
 :---------|:---------:
-??? | ???
+[Agile Mantle](http://ffxiclopedia.wikia.com/wiki/Agile_Mantle) | ???%
 
 How to find: Lottery off Talking Tree
 
@@ -106,8 +106,40 @@ LV: Impossible to Gauge!
 
 Item Name | Drop Chance
 :---------|:---------:
-Random Yummy Treats!!! | ???%
-Summerfest Katanas!!! | ???%
-**???** | **???% (???-ception!!!)**
+[Lotus Katana](http://ffxiclopedia.wikia.com/wiki/Lotus_Katana)| ???% 
+[Hardwood Katana](http://ffxiclopedia.wikia.com/wiki/Hardwood_Katana) | ???% 
+[Federation Stables Scarf](http://ffxiclopedia.wikia.com/wiki/Federation_Stable_Scarf) | ???%
+[Kingdom Stable Collar](http://ffxiclopedia.wikia.com/wiki/Kingdom_Stable_Collar) | ???%
+[Bonbori](http://ffxiclopedia.wikia.com/wiki/Bonbori) | ???% 
+[Festival Dolls](http://ffxiclopedia.wikia.com/wiki/Festival_Dolls) | ???% 
+[Katana-kazari](http://ffxiclopedia.wikia.com/wiki/Katana-kazari) | ???%
+[Seafood Stew](http://ffxiclopedia.wikia.com/wiki/Seafood_Stew) | ???%
+[Tarutaru Mochi](http://ffxiclopedia.wikia.com/wiki/Tarutaru_Mochi) | ???% 
+[Elvaan Mochi](http://ffxiclopedia.wikia.com/wiki/Elvaan_Mochi)| ???% 
+[Hume Mochi](http://ffxiclopedia.wikia.com/wiki/Hume_Mochi) | ???% 
+[Galka Mochi](http://ffxiclopedia.wikia.com/wiki/Galka_Mochi) | ???% 
+[Mithran Rice Cake](http://ffxiclopedia.wikia.com/wiki/Mithran_Rice_Cake) | ???% 
+[Tarutaru Rice Cake](http://ffxiclopedia.wikia.com/wiki/Tarutaru_Rice_Cake) | ???% 
+[Bastore Bream](http://ffxiclopedia.wikia.com/wiki/Bastore_Bream) | ???% 
+[Gold Lobster](http://ffxiclopedia.wikia.com/wiki/Gold_Lobster) | ???% 
+[Gold Carp](http://ffxiclopedia.wikia.com/wiki/Gold_Carp) | ???% 
+[Nebimonite](http://ffxiclopedia.wikia.com/wiki/Nebimonite) | ???% 
 
-How to find: ???
+ Gil: 
+* 9-12 (solo)
+* 4 (in party)
+
+How to find: 
+She is located close to the city gates.
+* West Ronfaure < I-7 > 
+* East Ronfaure  < G-7 >
+* North Gustaberg < L-7 >
+* South Gustaberg < J-8 >
+* West Sarutabaruta < J-8 >
+* East Sarutabaruta < H-12 > 
+
+Tips: 
+* This is a seasonal event NM. This means that the NM will not always be available. 
+* Respawn time is fast. About 5 - 6 minutes. 
+* WS Use:  Circle Blade, Dimensionnal Death
+* ~ 650 HP
