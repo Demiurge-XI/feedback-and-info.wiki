@@ -27,6 +27,7 @@ LV: Impossible to Gauge!
 Item Name | Drop Chance
 :---------|:---------:
 [Agile Mantle](http://ffxiclopedia.wikia.com/wiki/Agile_Mantle) | ???%
+[Earth Mantle](http://ffxiclopedia.wikia.com/wiki/Earth_Mantle) | ???%
 
 How to find: Lottery off Talking Tree
 
