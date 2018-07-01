@@ -28,6 +28,8 @@ Item Name | Drop Chance
 :---------|:---------:
 [Agile Mantle](http://ffxiclopedia.wikia.com/wiki/Agile_Mantle) | ???%
 [Earth Mantle](http://ffxiclopedia.wikia.com/wiki/Earth_Mantle) | ???%
+??? | ???%
+??? | ???%
 
 How to find: Lottery off Talking Tree
 
@@ -128,6 +130,7 @@ Item Name | Drop Chance
 [Gold Lobster](http://ffxiclopedia.wikia.com/wiki/Gold_Lobster) | ???% 
 [Gold Carp](http://ffxiclopedia.wikia.com/wiki/Gold_Carp) | ???% 
 [Nebimonite](http://ffxiclopedia.wikia.com/wiki/Nebimonite) | ???% 
+??? | ???%
 
  Gil: 
 * 9-12 (solo)
@@ -145,5 +148,5 @@ She is located close to the city gates.
 Tips: 
 * This is a seasonal event NM. This means that the NM will not always be available. 
 * Respawn time is fast. About 5 - 6 minutes. 
-* WS Use:  Circle Blade, Dimensionnal Death
+* WS Use:  Circle Blade, Dimensional Death
 * ~ 650 HP
