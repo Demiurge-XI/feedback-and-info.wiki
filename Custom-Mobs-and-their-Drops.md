@@ -95,8 +95,8 @@ Dragon Talon | 12%
 Dragon Meat (*veal?!*) | 6%
 Dragon Scale | 8%
 Dragon Bone | 3%
-Dragon Talon | 2%
-Dragon Scale | 1%
+2nd Dragon Talon | 2%
+2nd Dragon Scale | 1%
 
 How to find:
 
