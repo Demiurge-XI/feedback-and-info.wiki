@@ -9,7 +9,7 @@
 * [[List of known minor issues (don't report these)]]
 * [[Record of Server Modifications]]
 * Other [[Custom Additions]]
-* Holiday Events [[Custom Additions]]
+* Custom [[Holiday Events]]
 
 ***
 
