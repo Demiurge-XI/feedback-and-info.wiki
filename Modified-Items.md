@@ -4,7 +4,7 @@ _Note1: The original effects are still given, the custom effects are an addition
 
 ### Ambrosia  
 +7 or 7% _all the things!_  
-Stock retail/DSP:  
+##### Stock retail/DSP:  
 MaxHP  
 MaxMP  
 STR  
@@ -23,7 +23,7 @@ MP when Resting
 Defens  
 Evasion  
 
-Custom:  
+##### Custom:  
 Magic Attack Bonus  
 Magic Defense Bonus  
 Magic Accuracy  
@@ -35,9 +35,9 @@ Magic Crit Rate
 Weaponskill Accuracy  
 
 ### Amrita  
-Stock/DSP:  
+##### Stock/DSP:  
 Regen  
 Refresh  
 
-Custom:  
+##### Custom:  
 Regain  
