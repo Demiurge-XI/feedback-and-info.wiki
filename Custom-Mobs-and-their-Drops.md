@@ -58,7 +58,7 @@ LV: 47-49
 
 Item Name | Drop Chance
 :---------|:---------:
-Dragon Talon | 8%
+Dragon Blood | 8%
 Dragon Talon | 4%
 Dragon Scale | 6%
 
