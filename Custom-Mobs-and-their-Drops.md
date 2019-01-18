@@ -49,6 +49,11 @@ Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
 
 How to find: Timed spawn near ?-?
 
+_New Loot item_
+
+The following dropped for me on JAN/17/2019.  I have no idea what drop group this should be placed in.  - Raven
+
+[Carect Ring](https://ffxiclopedia.fandom.com/wiki/Carect_Ring) 
 ***
 
 ### Fire Dwagon
