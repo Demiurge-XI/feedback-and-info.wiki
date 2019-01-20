@@ -3,6 +3,7 @@
 * [Discord Channel](https://discord.gg/SSU3HMq) <br>
 * [Server Rules](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Server-Rules) <br>
 * [Server Features](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Record-of-Server-Modifications)
+* [Renamer List](https://github.com/Demiurge-DSP/feedback-and-info/tree/master/Renamer%20List)
 
 **Set Up Guides:**
 * [Client Install & Update](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Client-Installation---Client-Updates)
