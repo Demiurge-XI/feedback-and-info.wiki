@@ -20,4 +20,9 @@ Renamer List is an add-on.  So like other add-ons, you'll need to make sure to e
 > /renamer load demiurge
 
 
-Windower Example: 
+### Windower Example: 
+
+![Windower console command "renamer load demiurge"](https://snag.gy/8tLhVm.jpg)
+
+![Chat Window Activation Notice](https://snag.gy/O8LH9Y.jpg)
+
