@@ -1,6 +1,7 @@
 This information is pulled from the DemiUrge Discord server, initially.  Please feel free to make edits as you see fit.  ^^b
 
 ***
+### Winter Event 2018
 
 The Christmas Event is set to run from December 5, 2018 though January 5, 2019!
 
@@ -13,3 +14,10 @@ The Christmas Event is set to run from December 5, 2018 though January 5, 2019!
 Kill the Twinkling Treant and his friendly gift boxes, to get the toys and other fun items back!  Once complete, return to the Moogle and Goblin to claim your prize!
 
 ***
+
+The Autinum Event is set to run from October 20, 2018 at midnight through November 20, 2018 at midnight.
+
+* **Objective**: 
+> Defeat the evil Super Ghoul and his Negative energy Ghosts!
+>
+> Catch the escaped turkey! He's terribly fast and can roam the entire zone, so good luck! (not level capped this year)
