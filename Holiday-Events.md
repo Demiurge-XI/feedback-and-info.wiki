@@ -15,9 +15,10 @@ Kill the Twinkling Treant and his friendly gift boxes, to get the toys and other
 
 ***
 
-The Autinum Event is set to run from October 20, 2018 at midnight through November 20, 2018 at midnight.
+### Autumn Holiday Event 2018
+
+The Autumn Event is set to run from October 20, 2018 at midnight through November 20, 2018 at midnight.
 
 * **Objective**: 
-> Defeat the evil Super Ghoul and his Negative energy Ghosts!
->
-> Catch the escaped turkey! He's terribly fast and can roam the entire zone, so good luck! (not level capped this year)
+* Defeat the evil Super Ghoul and his Negative energy Ghosts!
+* Catch the escaped turkey! He's terribly fast and can roam the entire zone, so good luck! (not level capped this year)
