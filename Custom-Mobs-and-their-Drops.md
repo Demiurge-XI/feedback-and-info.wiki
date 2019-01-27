@@ -150,31 +150,21 @@ NM Level ranges:
 >
 > Remember the person swinging is the "owner" of the node
 
-### Burrower Worm
-Location: 
-Spawn Method:  Mining 
-Mob Type: 
-Discovered by: Apple Crumble
-
-Item Name | Drop Chance
-:---------|:---------:
-??? | ???
-
 ### Giant Amoeba
-Location: Zeruhn Mines
-Spawn Method:  Mining 
-Mob Type: 
-Discovered by: Apple Crumble
+Location: Zeruhn Mines <br>
+Spawn Method:  Mining <br>
+Mob Type: Jelly <br>
+Discovered by: Apple Crumble <br>
 
 Item Name | Drop Chance
 :---------|:---------:
 Onion Harness | ???
 
-### Lost Rabbit
-Location: Yughott Grotto
-Spawn Method:  Mining 
-Mob Type: 
-Discovered by: Rainbow
+### Lost Rabbit 
+Location: Yughott Grotto <br>
+Spawn Method:  Mining <br>
+Mob Type: Rabbit <br>
+Discovered by: Rainbow <br>
 
 Item Name | Drop Chance
 :---------|:---------:
@@ -182,10 +172,10 @@ Item Name | Drop Chance
 
 
 ### Rock Bomb Crag
-Location: Ifrit's Cauldron
-Spawn Method:  Mining 
-Mob Type: Bomb
-Discovered by: Apple Crumble
+Location: Ifrit's Cauldron <br>
+Spawn Method:  Mining <br>
+Mob Type: Bomb <br>
+Discovered by: Apple Crumble <br>
 
 Item Name | Drop Chance
 :---------|:---------:
