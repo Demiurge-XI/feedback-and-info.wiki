@@ -70,6 +70,7 @@ The following dropped for me on JAN/17/2019.  I have no idea what drop group thi
 Item Name | Drop Chance
 :---------|:---------:
 A bottled Pixie | ???
+??? | ???
 
 **Combat Notes**: 
 * Beware the Lethe Arrows!
@@ -145,13 +146,9 @@ Drops:
 * A couple low rare special items (like the gear) 
 * A few normally not even obtainable helm items at a better rate than you'd get helming for it
 
-NM Level ranges:
-
-> Teo Spoiler shared on JAN-27-2019 (Discord #Discoveries channel)
->
-> HELM NM's all spawn as even match no matter what lv you are, and their abilities vary by level range
->
-> Remember the person swinging is the "owner" of the node
+Other:
+* HELM NM's all spawn as a level relative to the highest level member of your party, and their abilities vary by level range
+* Remember the person who used it is the "owner" of the resource node. This means that is who the NM will initially target and who any resulting treasure chests will belong to.
 
 ### Giant Amoeba
 Location: Zeruhn Mines <br>
@@ -162,6 +159,13 @@ Discovered by: Apple Crumble <br>
 Item Name | Drop Chance
 :---------|:---------:
 Onion Harness | ???
+??? | ???
+??? | ???
+??? | ???
+??? | ???
+??? | ???
+??? | ???
+??? | ???
 
 ### Lost Rabbit 
 Location: Yughott Grotto <br>
@@ -171,6 +175,13 @@ Discovered by: Rainbow <br>
 
 Item Name | Drop Chance
 :---------|:---------:
+??? | ???
+??? | ???
+??? | ???
+??? | ???
+??? | ???
+??? | ???
+??? | ???
 ??? | ???
 
 
@@ -182,6 +193,13 @@ Discovered by: Apple Crumble <br>
 
 Item Name | Drop Chance
 :---------|:---------:
+??? | ???
+??? | ???
+??? | ???
+??? | ???
+??? | ???
+??? | ???
+??? | ???
 ??? | ???
 
 
