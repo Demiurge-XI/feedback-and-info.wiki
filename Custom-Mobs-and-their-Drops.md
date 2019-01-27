@@ -21,7 +21,6 @@ Puffball | 5%
 
 How to find: Timed pop. 
 
-***
 
 ### MegaloCordyceps
 **Jugner Forest**
@@ -59,6 +58,19 @@ The following dropped for me on JAN/17/2019.  I have no idea what drop group thi
 
 [Carect Ring](https://ffxiclopedia.fandom.com/wiki/Carect_Ring) 
 ***
+
+### Tooth Fairy
+**North Gustaberg**
+LV: ???
+How to find: Trade Teeth to her creepy alter (made of teeth) a.k.a  the ??? point.  
+
+Item Name | Drop Chance
+:---------|:---------:
+A bottled Pixie | ???
+
+_Beware the Lethe Arrows!_
+
+Respawn: ??
 
 ### Fire Dwagon
 **Riverne Site A**
@@ -115,7 +127,7 @@ How to find:
 
 # HELM NM
 
-HELM or Harvesting, Excavating, Logging, Mining as it's also known has been customized to allow you to Harvest, Excavate, Log, or Mine up creatures and attack you for ruining their home or burrow.  **You evil person you!** 
+HELM or **H**arvesting, **E**xcavating, **L**ogging, **M**ining as it's also known has been customized to allow you to Harvest, Excavate, Log, or Mine up creatures and attack you for ruining their home or burrow.  **You evil person you!** 
 
 ## What you should know. 
 
