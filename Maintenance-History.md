@@ -4,13 +4,37 @@ Come join us in [Discord](https://discord.gg/SSU3HMq) for future announcements.
 ## Maintenance History 
 This is a record of the past Maintenance schedule and some basic info on what was worked on. All past patch notes and updates can be found on Discord however. 
 
+
+### JAN-26-2019
+* Bug Fixes:
+  * Fixed spawn error with custom NM
+* Custom Content: 
+  * The first custom augmented loot has arrived!
+  * More than 20 new NMs added. No cooldowns!
+  * Gale Spikes (wind), Clod spikes (earth), and Deluge Spikes (water) now exist on select monsters and items.
+* HELM: 
+  * New goodies added to Harvesting/Excavation/Logging/Mining
+* Renamer list has been updated
+* Server Related: 
+  * New Commands - !slowmo and !hardcore are now available. 
+    * !slowmo = to self-nerf your speed 
+    * !hardcore = to self-nerf exp.  Note that hardcore mode will have additional custom content in the future.
+  * Caught up with Darkstar revision da69643a85dce2f6a93fe3479b86d058ccc0b2f3
+
+
+***
+
 ### JUNE-28-2018
 * Bug Fixes:
   * Fixed spawn error with custom NM
 * Renamer list has been updated
 
+***
+
 ### JUNE-23-2018 - Hotfix
 * Bomb Toss modified to account for goblins having greater stats than in stock DSP from boosted subjob.
+
+***
 
 ### JUNE-9-2018
 * Bug Fixes:
@@ -27,6 +51,8 @@ This is a record of the past Maintenance schedule and some basic info on what wa
   * Laid some prep work for future BCNM customizations including new non retail BCNM's
   * Updated to Darkstar Revision 60743063f9765b5af3cc097f30e7026bbe7e3ccd
   * Expected Client Version updated to 30180604_0
+
+***
 
 ### MAY-29-2018
 * Bug Fixes: 
@@ -52,6 +78,8 @@ This is a record of the past Maintenance schedule and some basic info on what wa
   * Created experimental "Never agro" mobMod. DeathWatch beetle gets to be our test subject.
   * Experimental attempt to prevent a packet from being sent too soon when player dies, in an attempt to avoid auto-homepointing the player
 
+***
+
 ### APR-26-2018 
 * Korroloka Tunnels Related Changes:
   * Some monster's levels in Korroloka Tunnels have been humbled and are no longer over level 75.
@@ -66,6 +94,8 @@ This is a record of the past Maintenance schedule and some basic info on what wa
   * Updated Windows and Visual Studio
   * Rebooted server after quite a long uptime 
 
+***
+
 ### APR-9-2018 
 * Type: Updates and fixes 
 * Reason:
@@ -76,6 +106,8 @@ This is a record of the past Maintenance schedule and some basic info on what wa
   * A suspicious Mithra will spawn in starting march 20th in West Ronfaure, East Ronfaure, North Gustaberg, South Gustaberg, West Sarutabaruta, East Sarutabaruta. Is she the leader of a gang of Cyborg Samurai Pirate Fomors here to steal the Gengi Armor? Stop whatever her nefarious plans are (and take her stuff, yo ho fiddle dee dee)
 
 
+***
+
 ### MAR-26-2018 
 * Time: ~4:30 PM (Pacific)
 * Type: Updates and fixes
@@ -84,6 +116,8 @@ This is a record of the past Maintenance schedule and some basic info on what wa
   * Adjustments made for mob magic evasion; some mobs basically had no magic evasion at all
   * Subjob QoL; A default subjob was added for all newly created characters. Stop by a Moogle to change the sub to something else. 
 
+
+***
 
 ### MAR-17-2018 
 * Time: 2pm (Eastern)
