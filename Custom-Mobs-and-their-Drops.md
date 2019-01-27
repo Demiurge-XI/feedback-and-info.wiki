@@ -57,11 +57,14 @@ _New Loot item_
 The following dropped for me on JAN/17/2019.  I have no idea what drop group this should be placed in.  - Raven
 
 [Carect Ring](https://ffxiclopedia.fandom.com/wiki/Carect_Ring) 
+
 ***
 
 ### Tooth Fairy
 **North Gustaberg**
+
 LV: ???
+
 How to find: Trade Teeth to her creepy alter (made of teeth) a.k.a  the ??? point.  
 
 Item Name | Drop Chance
@@ -70,7 +73,9 @@ A bottled Pixie | ???
 
 _Beware the Lethe Arrows!_
 
-Respawn: ??
+Respawn: ???
+
+***
 
 ### Fire Dwagon
 **Riverne Site A**
