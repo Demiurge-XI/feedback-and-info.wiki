@@ -61,19 +61,22 @@ The following dropped for me on JAN/17/2019.  I have no idea what drop group thi
 ***
 
 ### Tooth Fairy
-**North Gustaberg**
+**North Gustaberg** <br>
+**LV**: ??? <br>
+**How to find**: Trade Teeth to her creepy alter (made of teeth) a.k.a  the ??? point @  <**F-7**> 
+* 12 x [Sheep Teeth](https://ffxiclopedia.fandom.com/wiki/Sheep_Tooth) has been confirmed as a worthy sacrifice.   
 
-LV: ???
-
-How to find: Trade Teeth to her creepy alter (made of teeth) a.k.a  the ??? point.  
-
+**The real reason why you came looking**: 
 Item Name | Drop Chance
 :---------|:---------:
 A bottled Pixie | ???
 
-_Beware the Lethe Arrows!_
+**Combat Notes**: 
+* Beware the Lethe Arrows!
 
-Respawn: ???
+**Respawn**: 
+* The ???  point respawn instantly. 
+* If you wipe, you have approx. 3 minutes before she despawns.
 
 ***
 
