@@ -2,6 +2,10 @@ _Note1: all drop rates are before accounting for Treasure Hunter bonuses. Treasu
 
 _Note2: items dropped and the rates at which they drop are subject to future revision as server population grows._
 
+### [HELM NM List](#helm-nm)
+### [Event NM List](#event-nm)
+
+
 ***
 
 ### Talking Tree
@@ -109,6 +113,74 @@ How to find:
 
 ***
 
+# HELM NM
+
+HELM or Harvesting, Excavating, Logging, Mining as it's also known has been customized to allow you to Harvest, Excavate, Log, or Mine up creatures and attack you for ruining their home or burrow.  **You evil person you!** 
+
+## What you should know. 
+
+Drops: 
+* Several uncommon items as a common drop
+* A few rare items at a medium rate
+* A couple low rare special items (like the gear) 
+* A few normally not even obtainable helm items at a better rate than you'd get helming for it
+
+NM Level ranges:
+
+> Teo Spoiler shared on JAN-27-2019 (Discord #Discoveries channel)
+>
+> HELM NM's all spawn as even match no matter what lv you are, and their abilities vary by level range
+>
+> Remember the person swinging is the "owner" of the node
+
+### Burrower Worm
+Location: 
+Spawn Method:  Mining 
+Mob Type: 
+Discovered by: Apple Crumble
+
+Item Name | Drop Chance
+:---------|:---------:
+??? | ???
+
+### Giant Amoeba
+Location: Zeruhn Mines
+Spawn Method:  Mining 
+Mob Type: 
+Discovered by: Apple Crumble
+
+Item Name | Drop Chance
+:---------|:---------:
+Onion Harness | ???
+
+### Lost Rabbit
+Location: Yughott Grotto
+Spawn Method:  Mining 
+Mob Type: 
+Discovered by: Rainbow
+
+Item Name | Drop Chance
+:---------|:---------:
+??? | ???
+
+
+### Rock Bomb Crag
+Location: Ifrit's Cauldron
+Spawn Method:  Mining 
+Mob Type: Bomb
+Discovered by: Apple Crumble
+
+Item Name | Drop Chance
+:---------|:---------:
+??? | ???
+
+
+***
+
+
+# Event NM
+
+
 ### Fishy Mithra
 **West Ronfaure, East Ronfaure, North Gustaberg**  
 **South Gustaberg, West Sarutabaruta, East Sarutabaruta**
@@ -155,3 +227,5 @@ Tips:
 * Respawn time is fast. About 5 - 6 minutes. 
 * WS Use:  Circle Blade, Dimensional Death
 * ~ 650 HP
+
+
