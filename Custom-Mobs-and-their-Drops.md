@@ -66,7 +66,7 @@ The following dropped for me on JAN/17/2019.  I have no idea what drop group thi
 **How to find**: Trade Teeth to her creepy alter (made of teeth) a.k.a  the ??? point @  <**F-7**> 
 * 12 x [Sheep Teeth](https://ffxiclopedia.fandom.com/wiki/Sheep_Tooth) has been confirmed as a worthy sacrifice.   
 
-**The real reason why you came looking**: 
+**The real reason why you came looking**: <br>
 Item Name | Drop Chance
 :---------|:---------:
 A bottled Pixie | ???
