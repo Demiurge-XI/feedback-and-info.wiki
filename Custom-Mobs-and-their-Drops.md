@@ -201,6 +201,20 @@ Item Name | Drop Chance
 ??? | ???%
 ??? | ???%
 
+### Orc-Biter 
+Location: Ghelsba Outpost  <br>
+Spawn Method: Logging <br>
+Type: Chigoe (fleas and ticks are gross!) <br>
+Discovered by: Raven
+
+Item Name | Drop Chance
+:---------|:---------:
+Willow log | ???%
+Maple log | ???%
+
+Abilities: 
+ * 2-Hour: Mighty Strikes used @ 50% health
+ * Can spawn back to back hatchet swings. 
 
 ### Rock Bomb Crag
 Location: Ifrit's Cauldron <br>
