@@ -151,6 +151,22 @@ Other:
 * HELM NM's all spawn as a level relative to the highest level member of your party, and their abilities vary by level range
 * Remember the person who used it is the "owner" of the resource node. This means that is who the NM will initially target and who any resulting treasure chests will belong to.
 
+### Excavated_Chest 
+Location: Korroloka Tunnel  <br>
+Spawn Method: Excavating <br>
+Type:  Treasure Chest <br>
+* These chests contain a single item and do not require a key to open, unlike the Treasure or Coffer chest counterparts.  <br>
+* You may not uncover a chest at every node you excavate.
+
+Discovered by: Raven
+
+Item Name | Loot Chance
+:---------|:---------:
+Coral Fragment | ???%
+Seashell | ???%
+Turtle Shell | ???%
+
+
 ### Giant Amoeba
 Location: Zeruhn Mines <br>
 Spawn Method:  Mining <br>
