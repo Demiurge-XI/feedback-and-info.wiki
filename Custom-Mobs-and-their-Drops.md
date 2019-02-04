@@ -211,6 +211,7 @@ Item Name | Drop Chance
 :---------|:---------:
 Willow log | ???%
 Maple log | ???%
+Butterpear | ???%
 
 Abilities: 
  * 2-Hour: Mighty Strikes used @ 50% health
