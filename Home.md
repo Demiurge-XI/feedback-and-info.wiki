@@ -10,6 +10,7 @@
 * [[Record of Server Modifications]]
 * Other [[Custom Additions]]
 * Custom [[Holiday Events]]
+* [[Expansion]] Pack Details
 
 ***
 
