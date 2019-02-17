@@ -4,6 +4,54 @@ Come join us in [Discord](https://discord.gg/SSU3HMq) for future announcements.
 ## Maintenance History 
 This is a record of the past Maintenance schedule and some basic info on what was worked on. All past patch notes and updates can be found on Discord however. 
 
+[Patch Notes from 2019](#2019) || [Patch Notes from 2018](#2018) 
+
+---
+
+## 2019
+
+### FEB-17-2019
+
+* Job Updates:
+  * Dragon Killer II, Smite I and II were added to DRG wyverns
+  * Add Conserve TP trait was updated
+
+* Monsters / NMs / Custom NMs: 
+  * Castle Oztroja Fishing Hole has been fixed. All PLDs will rejoice as they can trigger their AF quest without fishing. 
+  * MagiPug and DragonPug Gyara's loot pools were updated and now include steal items (more fish scales?)
+  * Talking Tree loot has joined the SQL loot train (see Server section).
+  * Zoredonite has an additional item added to the loot pool: Harajnite. Igqira huaraches hype! 
+  * 2 Hour adjustment for Goblins has been updated
+    * The change was from old code to new code that has the identical behavior, for -every- custom NM
+  * Code for Steelfleece Baldarich & Bloodtear Baldurf was updated. 
+  * Gerwitz's scythe update: 2hr and AE
+
+
+* NPC (Jeuno)
+  * Chenokih now sells listed socks instead of socks that are only fit for an emperor
+
+* HELM
+  * Custom NMs have had their 1/2-Hours reverted from a recent DSP update
+  * Orcish Mudder and MegaloCordyceps has been updated to SQL. 
+    * Drop rates have marginally raised as a result. 
+  * Orichalcum Ore was added Phantom worms loot pool and blatantly advertise it into our Discord by way of commit message 
+  * Luminium Ore to Yughott Grotto mining possibilities
+  * Change to where the Excavated chests will spawn. They are at the player and not on the node. 
+  * HELM NM damage:level calculations were updated 
+
+* AH BOT / Items:
+  * Imperial Flour was added to AH at retail NPC price
+  * Red Moko Grass stack totals were updated to be less silly
+
+* LUA Zones Updates
+  * Maze of Shakhrami 
+  * Middle Delkfutt
+  * Meriphataud Mountains
+
+* Server Update:
+  * The aforementioned scripted drops are being added to SQL in order to allow for a future tool to allow for item lookups to see what drops them and where when you do an Item search. 
+
+---
 
 ### JAN-26-2019
 * Bug Fixes:
@@ -22,7 +70,7 @@ This is a record of the past Maintenance schedule and some basic info on what wa
   * Caught up with Darkstar revision da69643a85dce2f6a93fe3479b86d058ccc0b2f3
 
 
-***
+## 2018
 
 ### JUNE-28-2018
 * Bug Fixes:
