@@ -24,4 +24,15 @@ Note: These rings are **ONLY** for starting characters. If you attempt to purcha
 * Accuracy +1
 * Ranged Accuracy +1
 
----
+***
+
+### HELM NM Drops
+
+#### Augmented Gear from [Attohwa Chasm](https://ffxiclopedia.fandom.com/wiki/Attohwa_Chasm)
+* Elite Beret: int+2 conserve mp +1
+* Elite Beret: int+2 conserve mp +2
+* Fluorite Ring: Attack +3 Ice +3
+* Fluorite Ring: Attack +3 Dark +3
+* Fluorite Ring: Attack +2 Dark +3
+* Wivre Gorget: Crit +1%
+* Wivre Gorget: Crit +2%
