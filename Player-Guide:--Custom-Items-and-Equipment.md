@@ -28,6 +28,8 @@ Note: These rings are **ONLY** for starting characters. If you attempt to purcha
 
 ### HELM NM Drops
 
+These are some of the drops (and augments). For more information on the [HELM NMs](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Custom-Mobs-and-their-Drops#helm-nm) check out this link.
+
 #### Augmented Gear from [Attohwa Chasm](https://ffxiclopedia.fandom.com/wiki/Attohwa_Chasm)
 * Elite Beret: int+2 conserve mp +1
 * Elite Beret: int+2 conserve mp +2
