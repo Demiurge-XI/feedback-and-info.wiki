@@ -145,13 +145,14 @@ Drops:
 * Several uncommon items as a common drop
 * A few rare items at a medium rate
 * A couple low rare special items (like the gear) 
+  * For a list of gear with augments please check out [this link](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Player-Guide:--Custom-Items-and-Equipment#helm-nm-drops)
 * A few normally not even obtainable helm items at a better rate than you'd get helming for it
 
 Other:
 * HELM NM's all spawn as a level relative to the highest level member of your party, and their abilities vary by level range
 * Remember the person who used it is the "owner" of the resource node. This means that is who the NM will initially target and who any resulting treasure chests will belong to.
 
-### Excavated_Chest 
+### Excavated Chest 
 Location: Korroloka Tunnel  <br>
 Spawn Method: Excavating <br>
 Type:  Treasure Chest <br>
