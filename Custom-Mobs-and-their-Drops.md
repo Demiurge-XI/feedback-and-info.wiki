@@ -70,7 +70,7 @@ The following dropped for me on JAN/17/2019.  I have no idea what drop group thi
 
 Item Name | Drop Chance
 :---------|:---------:
-A bottled Pixie | ???%
+A bottled Pixie | 100%
 ??? | ???%
 
 **Combat Notes**: 
