@@ -225,8 +225,11 @@ Discovered by: Raven
 
 Item Name | Drop Chance
 :---------|:---------:
-Willow log | ???%
-Maple log | ???%
+Willow Log | ???%
+Maple Log | ???%
+Elm Log | ???%
+Ash Log | ???%
+Bloodwood Log | ???%
 Butterpear | ???%
 
 Abilities: 
