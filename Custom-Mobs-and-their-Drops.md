@@ -85,7 +85,7 @@ A bottled Pixie | 100%
 ### Unicorn
 **The Sanctuary of Zi'tah** <br>
 **LV**: ??? <br>
-**How to find**: Trade A bottled Pixie to a rainbow-colored turd a.k.a  the ??? point @  <**a certain spot**> 
+**How to find**: Trade A bottled Pixie to a rainbow-colored turd a.k.a  the ??? point @ approx. <**K-9**> 
 * Bottle the Tooth Fairy to sacrifice it to a Unicorn.  _Obviously, right?_   
 
 **The real reason why you came looking**:
