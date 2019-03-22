@@ -82,6 +82,31 @@ A bottled Pixie | 100%
 
 ***
 
+### Unicorn
+**The Sanctuary of Zi'tah** <br>
+**LV**: ??? <br>
+**How to find**: Trade A bottled Pixie to a rainbow-colored turd a.k.a  the ??? point @  <**a certain spot**> 
+* Bottle the Tooth Fairy to sacrifice it to a Unicorn.  _Obviously, right?_   
+
+**The real reason why you came looking**:
+
+Item Name | Drop Chance
+:---------|:---------:
+Divine Log | ???%
+Unicorn Horn | ???%
+Caract Choker | ???%
+Saggitarius' Bow | ???%
+Behemoth Hide | ???%
+??? | ???%
+
+**Combat Notes**: 
+* Beware of **_Scintillent Lance_** - It can damn-near one-shot you, and goes through shadows.
+
+**Respawn**: 
+* The ??? point respawns with a slight delay (possibly 5 or so minutes). 
+
+***
+
 ### Fire Dwagon
 **Riverne Site A**
 
