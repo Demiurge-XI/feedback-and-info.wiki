@@ -112,30 +112,28 @@ Behemoth Hide | ???%
 
 LV: 47-49
 
-Item Name | Drop Chance
-:---------|:---------:
-Dragon Blood | 8%
-Dragon Talon | 4%
-Dragon Scale | 6%
+Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
+:---------|:---------:|:---------:|:---------:
+Dragon Scale | 8% | n/a | n/a
+Dragon Blood | 6% | n/a | n/a
+Flame Shield | ?% | n/a | n/a
+Dragon Talon | 6.5% | 1 | 52%
+Dragon Scale | 6.5% | 1 | 48%
 
 How to find: Timed pop
 
 ***
 
-### Earth Dwagon
-**Riverne Site B**
+### Ice Dwagon
+**???**
 
-LV: 57-59
+LV: ??-??
 
-Item Name | Drop Chance
-:---------|:---------:
-Dragon Blood | 50%
-Dragon Talon | 10%
-Dragon Scale | 6%
-Dragon Bone | 5%
-Dragon Scale | 1%
+Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
+:---------|:---------:|:---------:|:---------:
+???? | ?% | ? | ?
 
-How to find: Timed pop
+How to find: ???
 
 ***
 
@@ -144,19 +142,62 @@ How to find: Timed pop
 
 LV: 77-79
 
-Item Name | Drop Chance
-:---------|:---------:
-Dragon Blood | 50%
-Dragon Talon | 12%
-Dragon Meat (*veal?!*) | 6%
-Dragon Scale | 8%
-Dragon Bone | 3%
-2nd Dragon Talon | 2%
-2nd Dragon Scale | 1%
+Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
+:---------|:---------:|:---------:|:---------:
+Dragon Scale | 12% | n/a | n/a
+Dragon Talon | 4% | n/a | n/a
+Dragon Blood | 6% | n/a | n/a
+Dragon Meat (*veal?!*) | 6.5% | 1 | 52%
+2nd Dragon Scale | 6.5% | 1 | 48%
+Dragon Bone | 6.5% | 2 | 10%
+2nd Dragon Talon | 6.5% | 2 | 90%
 
 How to find:
 
 ![NA Button](http://i.imgur.com/Fyss1Mn.jpg)
+
+***
+
+### Earth Dwagon
+**Riverne Site B**
+
+LV: 57-59
+
+Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
+:---------|:---------:|:---------:|:---------:
+Dragon Talon | 6% | n/a | n/a
+Dragon Scale | 10% | n/a | 
+2nd Dragon Scale | 1% | n/a | n/a
+Dragon Bone | 20% | 1 | 15%
+Dragon Blood | 20% | 1 | 85%
+
+How to find: Timed pop
+
+***
+
+### Lightning Dwagon
+**???**
+
+LV: ??-??
+
+Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
+:---------|:---------:|:---------:|:---------:
+???? | ?% | ? | ?
+
+How to find: ???
+
+***
+
+### Water Dwagon
+**???**
+
+LV: ??-??
+
+Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
+:---------|:---------:|:---------:|:---------:
+???? | ?% | ? | ?
+
+How to find: ???
 
 ***
 
