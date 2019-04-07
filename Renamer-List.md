@@ -11,14 +11,18 @@ Your first stop: https://github.com/TeoTwawki/renamer
 * If you need help with the Add-on installation please come chat with us in Discord so we can help. 
 
 ### Where is the most recent Demiurge NPC List?
-The updated list is located: https://github.com/Demiurge-DSP/feedback-and-info/tree/master/Renamer%20List Make sure you update the list if you are seeing NPCs and your client is up to date already. 
+The updated list is located: https://github.com/Demiurge-DSP/feedback-and-info/tree/master/Renamer%20List Make sure you update the list if you are seeing NPCs and your client is up to date already. **Make sure you save it as a .lua file not a .txt file, or renamer won't see it!**
 
 ### How do I use it?
-Renamer List is an add-on.  So like other add-ons, you'll need to make sure to enable them once you are logged in. 
-> /addon load renamer
->
-> /renamer load demiurge
-
+Renamer is an add-on.  So like other add-ons, you'll need to make sure to enable them once you are logged in. 
+```
+/addon load renamer
+```
+And then load the list with:
+```
+/renamer load demiurge
+```
+**Both** lines can be added to your startup like any other add-on.
 
 ### Windower Example: 
 
