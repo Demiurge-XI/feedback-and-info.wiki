@@ -13,6 +13,6 @@
 | Scars of Abyssea <br> <br> | Abyssea <br> <br> | not planned <br> <br> | depends on player demands: overwhelming majority required <br> <br> |
 | Heroes of Abyssea <br> <br> | Abyssea <br> <br> | not planned <br> <br> | depends on player demands: overwhelming majority required <br> <br> |
 | Seekers of Adoulin <br> <br> | SoA <br> <br> | under consideration <br> <br> | far future possibly custom, Teo dislikes item levels <br> <br> |
-| Rhapsodies of Vana'diel <br> | RoV <br> <br> | under consideration <br> <br> | far future possibly custom <br> <br> |
+| Rhapsodies of Vana'diel <br> <br> | RoV <br> <br> | under consideration <br> <br> | far future possibly custom <br> <br> |
 
 For other information and updates, please check out the via pinned comments within the [Info Discord channel](https://discordapp.com/invite/SSU3HMq). 
