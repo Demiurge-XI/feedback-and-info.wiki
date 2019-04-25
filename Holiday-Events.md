@@ -1,6 +1,6 @@
-# Holiday Event Calendar 
+# Annual Event Calendar 
 
-| Event Title | Start | End | Notes |
+| Event | Start | End | Notes |
 | :--- | :--- | :--- | :--- |
 | To be announced | January 22nd | February 1st | -- |
 | To be announced | February 6th | February 20th | -- |
