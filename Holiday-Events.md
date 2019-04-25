@@ -1,14 +1,14 @@
 # Holiday Event Calendar 
 
-| Start | End | Event Title | Notes |
-| :--- | :--- | :---: | :--- |
-| January 22nd | February 1st | to be announced | -- |
-| February 6th | February 20th | to be announced | -- |
+| Event Title | Start | End | Notes |
+| :--- | :--- | :--- | :--- |
+| To be announced | January 22nd | February 1st | -- |
+| To be announced | February 6th | February 20th | -- |
 | May 20th | August 20th | Fishy Mithra | -- |
-| June 22nd | July 18th | to be announced | -- |
-| October 1st | November 30th | Catch that Turkey! | -- |
-| October 1st | November 30th | Super Ghouls N-Ghosts | -- |
-| December 5th | January 5th | to be announced | X-mas event that needs a catchy name (suggest one) |
+| To be announced | June 22nd | July 18th | -- |
+| Catch that Turkey! | October 1st | November 30th | -- |
+| Super Ghouls N-Ghosts | October 1st | November 30th | -- |
+| Xmas (to be renamed) | December 5th | January 5th | needs a catchy name (suggest one) |
 
 ***
 # Past Events and Details
