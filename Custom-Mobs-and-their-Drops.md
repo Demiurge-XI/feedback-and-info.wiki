@@ -233,6 +233,16 @@ Coral Fragment | ???%
 Seashell | ???%
 Turtle Shell | ???%
 
+### Excavated Chest 
+Location: Attohwa chasm  <br>
+Spawn Method: Excavating <br>
+Type:  Treasure Chest <br>
+* These chests contain a single item and do not require a key to open, unlike the Treasure or Coffer chest counterparts.  <br>
+* You may not uncover a chest at every node you excavate.
+
+Item Name | Loot Chance
+:---------|:---------:
+Elite Beret | ???%
 
 ### Giant Amoeba
 Location: Zeruhn Mines <br>
