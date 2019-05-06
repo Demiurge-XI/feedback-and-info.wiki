@@ -240,9 +240,13 @@ Type:  Treasure Chest <br>
 * These chests contain a single item and do not require a key to open, unlike the Treasure or Coffer chest counterparts.  <br>
 * You may not uncover a chest at every node you excavate.
 
-Item Name | Loot Chance
-:---------|:---------:
-Elite Beret | ???%
+Item Name | Loot Chance | Augments
+----------|-------------|---------
+Elite Beret | ???% | INT +1~3, Conserve MP +1~3
+Flourite Ring | ???% | Attack +2~3, Resist +3~4
+Wivre Gorget | ???% | Crit +1~2%
+Adaman Barbuta | ???% | Cure Potency +2%, Spell Interruption -2
+Dragon Bone | ???% | N/A
 
 ### Giant Amoeba
 Location: Zeruhn Mines <br>
