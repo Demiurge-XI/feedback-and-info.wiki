@@ -319,6 +319,21 @@ Item Name | Drop Chance
 ??? | ???%
 ??? | ???%
 
+### Scratt
+Location: Buburimu <br>
+Spawn Method:  Logging <br>
+Mob Type: Spriggans <br>
+Discovered by: Raven <br>
+
+Item Name | Drop Chance
+:---------|:---------:
+Dogwood Log | ???%
+Mahogany Log | ???%
+Holly Log | ???%
+Rosewood Log | ???%
+Buburimu Grapes | ???%
+??? | ???%
+??? | ???%
 
 ### Yagudo-Biter
 Location: Giddius <br>
