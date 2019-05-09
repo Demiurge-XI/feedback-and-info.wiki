@@ -289,7 +289,7 @@ Other:
 ### Yagudo-Biter
 
 **Spawn Method**: Harvesting <br />
-**Mob Type**: <br />
+**Mob Type**: Gnat <br />
 **Discovered By**: Raven <br />
 **Two Hour**: Blood Weapon
 
