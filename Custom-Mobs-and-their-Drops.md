@@ -218,157 +218,302 @@ Other:
 * HELM NM's all spawn as a level relative to the highest level member of your party, and their abilities vary by level range
 * Remember the person who used it is the "owner" of the resource node. This means that is who the NM will initially target and who any resulting treasure chests will belong to.
 
-### Excavated Chest 
-Location: Korroloka Tunnel  <br>
-Spawn Method: Excavating <br>
-Type:  Treasure Chest <br>
-* These chests contain a single item and do not require a key to open, unlike the Treasure or Coffer chest counterparts.  <br>
-* You may not uncover a chest at every node you excavate.
+## Attohwa Chasm
 
-Discovered by: Raven
+### Excavated Chest
 
-Item Name | Loot Chance
-:---------|:---------:
-Coral Fragment | ???%
-Seashell | ???%
-Turtle Shell | ???%
+**Spawn Method**: Excavation <br />
+**Mob Type**: Chest <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
 
-### Excavated Chest 
-Location: Attohwa chasm  <br>
-Spawn Method: Excavating <br>
-Type:  Treasure Chest <br>
-* These chests contain a single item and do not require a key to open, unlike the Treasure or Coffer chest counterparts.  <br>
-* You may not uncover a chest at every node you excavate.
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| Dragon Bone | ??? |
 
-Item Name | Loot Chance | Augments
-----------|-------------|---------
-Elite Beret | ???% | INT +1~3, Conserve MP +1~3
-Flourite Ring | ???% | Attack +2~3, Resist +3~4
-Wivre Gorget | ???% | Crit +1~2%
-Adaman Barbuta | ???% | Cure Potency +2%, Spell Interruption -2
-Dragon Bone | ???% | N/A
-
-### Giant Amoeba
-Location: Zeruhn Mines <br>
-Spawn Method:  Mining <br>
-Mob Type: Jelly <br>
-Discovered by: Apple Crumble <br>
-
-Item Name | Drop Chance
-:---------|:---------:
-Onion Harness | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-
-### Goblin Climber
-Location: Jugner Forest <br>
-Spawn Method:  Logging <br>
-Mob Type: Goblin <br>
-Discovered by: Raven <br>
-
-Item Name | Drop Chance
-:---------|:---------:
-jacaranda log | ???%
-Tell's crossbow | ???%
-??? | ???%
-
-2-Hour:  Eagle Eye Shot
-
-
-### Lost Rabbit 
-Location: Yughott Grotto <br>
-Spawn Method:  Mining <br>
-Mob Type: Rabbit <br>
-Discovered by: Rainbow <br>
-
-Item Name | Drop Chance
-:---------|:---------:
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-
-### Orc-Biter 
-Location: Ghelsba Outpost  <br>
-Spawn Method: Logging <br>
-Type: Chigoe (fleas and ticks are gross!) <br>
-Discovered by: Raven
-
-Item Name | Drop Chance
-:---------|:---------:
-Willow Log | ???%
-Maple Log | ???%
-Elm Log | ???%
-Ash Log | ???%
-Bloodwood Log | ???%
-Butterpear | ???%
-
-Abilities: 
- * 2-Hour: Mighty Strikes used @ 50% health
- * Can spawn back to back hatchet swings. 
-
-### Rock Bomb Crag
-Location: Ifrit's Cauldron <br>
-Spawn Method:  Mining <br>
-Mob Type: Bomb <br>
-Discovered by: Apple Crumble <br>
-
-Item Name | Drop Chance
-:---------|:---------:
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
-??? | ???%
+## Buburimu Peninsula
 
 ### Scratt
-Location: Buburimu <br>
-Spawn Method:  Logging <br>
-Mob Type: Spriggans <br>
-Discovered by: Raven <br>
 
-Item Name | Drop Chance
-:---------|:---------:
-Dogwood Log | ???%
-Mahogany Log | ???%
-Holly Log | ???%
-Rosewood Log | ???%
-Buburimu Grapes | ???%
-??? | ???%
-??? | ???%
+**Spawn Method**: Logging <br />
+**Mob Type**: Spriggans <br />
+**Discovered By**: Raven <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| Dogwood Log | ??? |
+
+## Carpenters' Landing
+
+### Beetle-Eater
+
+**Spawn Method**: Logging <br />
+**Mob Type**: ??? <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## East Ronfaure
+
+### Mogtrap
+
+**Spawn Method**: Logging <br />
+**Mob Type**: ??? <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Ghelsba Outpost
+
+### Orc-Biter
+
+**Spawn Method**: Logging <br />
+**Mob Type**: Chigoe <br />
+**Discovered By**: Raven <br />
+**Two Hour**: Mighty Strikes
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| Bloodwood Log | ??? |
+| Butterpear | ??? |
+
+## Giddeus
 
 ### Yagudo-Biter
-Location: Giddius <br>
-Spawn Method:  Harvesting <br>
-Mob Type: Gnat <br>
-Discovered by: Raven <br>
 
-Item Name | Drop Chance
-:---------|:---------:
-fresh marjoram | ???%
-clump of red moko grass | ???%
-sprig of dyer's woad | ???%
-burdock root | ???%
+**Spawn Method**: Harvesting <br />
+**Mob Type**: <br />
+**Discovered By**: Raven <br />
+**Two Hour**: Blood Weapon
 
-Gil: 2,553 - 3,738
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| Burdock | ??? |
 
-2-Hour: Blood Weapon
+## Gusgen Mines
 
+### Exploding Curse
 
-***
+**Spawn Method**: Mining <br />
+**Mob Type**: ??? <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
 
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Ifrit's Cauldron
+
+### RockBombCrag
+
+**Spawn Method**: Mining <br />
+**Mob Type**: Bomb <br />
+**Discovered By**: Applecrumble <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| Molybdenum Ore | ??? |
+
+## Jugner Forest
+
+### Goblin Climber
+
+**Spawn Method**: Logging <br />
+**Mob Type**: Goblin <br />
+**Discovered By**: Raven <br />
+**Two Hour**: Eagle Eye Shot
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| Jacaranda Log | ??? |
+| Tell's Crossbow | ??? |
+
+## Korroloka Tunnel
+
+### Excavated Chest
+
+**Spawn Method**: Excavation <br />
+**Mob Type**: Chest <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Maze of Shakhrami
+
+### Excavated Chest
+
+**Spawn Method**: Excavation <br />
+**Mob Type**: Chest <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Misareaux Coast
+
+### Thunderbug
+
+**Spawn Method**: Logging <br />
+**Mob Type**: ??? <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Newton Movalpolos
+
+### Moblin Tunneler
+
+**Spawn Method**: Mining <br />
+**Mob Type**: Moblin <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Oldton Movalpolos
+
+### Goblin Tunneler
+
+**Spawn Method**: Mining <br />
+**Mob Type**: Goblin <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Palborough Mines
+
+### Massive Mole
+
+**Spawn Method**: Mining <br />
+**Mob Type**: ??? <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Tahrongi Canyon
+
+### Excavated Chest
+
+**Spawn Method**: Excavation <br />
+**Mob Type**: Chest <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## West Sarutabaruta
+
+### Pompilid Wasp
+
+**Spawn Method**: Harvesteing <br />
+**Mob Type**: Giant Bee <br />
+**Discovered By**: <br />
+**Two Hour**: Eagle Eye Shot
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Yhoator Jungle
+
+### Deadly Swarm 
+
+**Spawn Method**: ??? <br />
+**Mob Type**: ??? <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+### Man-Eater Moth
+
+**Spawn Method**: ??? <br />
+**Mob Type**: ??? <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Yughott Grotto
+
+### Lost Rabbit
+
+**Spawn Method**: Mining <br />
+**Mob Type**: Rabbit <br />
+**Discovered By**: Rainbow <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Yuhtunga Jungle 
+
+### Bird Eater
+
+**Spawn Method**: ??? <br />
+**Mob Type**: ??? <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+### Ctenizidae
+
+**Spawn Method**: ??? <br />
+**Mob Type**: ???  <br />
+**Discovered By**: <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| ??? | ??? |
+
+## Zeruhn Mines
+
+### Giant Amoeba
+
+**Spawn Method**: Mining <br />
+**Mob Type**: Jelly <br />
+**Discovered By**:  Applecrumble <br />
+**Two Hour**: N/A
+
+| Item Name | Drop Chance |
+| --------- | ----------- |
+| Onion Harness | ??? |
 
 # Event NM
 
