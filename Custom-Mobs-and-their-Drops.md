@@ -227,9 +227,13 @@ Other:
 **Discovered By**: <br />
 **Two Hour**: N/A
 
-| Item Name | Drop Chance |
-| --------- | ----------- |
-| Dragon Bone | ??? |
+| Item Name | Drop Chance | Augments |
+| --------- | ----------- | -------- |
+| Dragon Bone | ??? | N/A |
+| Adaman Barbuta | ??? | Cure Potency +2%, Spell Interruption -2% |
+| Elite Beret | ??? | Int +1\~3, Conserve MP +1\~2 |
+| Flourite Ring | ??? | Attack +2\~3, Resist +3\~4 |
+| Wivre Gorget | ??? | Crit +1\~2% |
 
 ## Buburimu Peninsula
 
