@@ -443,7 +443,8 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Eggplant | ??? |
+| Pephredo Hive Chip | ??? |
 
 ## Yhoator Jungle
 
