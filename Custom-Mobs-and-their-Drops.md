@@ -363,9 +363,9 @@ Other:
 **Discovered By**: <br />
 **Two Hour**: N/A
 
-| Item Name | Drop Chance |
-| --------- | ----------- |
-| ??? | ??? |
+| Item Name | Drop Chance | Augments |
+| --------- | ----------- | -------- |
+| Lizard Ledelsens | ??? | DEX +2, VIT +2
 
 ## Misareaux Coast
 
@@ -430,7 +430,8 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Protect Earring | ??? |
+| Coral Fragment | ??? |
 
 ## West Sarutabaruta
 
