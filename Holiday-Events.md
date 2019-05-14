@@ -34,3 +34,28 @@ The Autumn Event is set to run from October 20, 2018 at midnight through Novembe
 * **Objective**: 
 * Defeat the evil Super Ghoul and his Negative energy Ghosts!
 * Catch the escaped turkey! He's terribly fast and can roam the entire zone, so good luck! (not level capped this year)
+
+### Easter Event 2019
+
+Trade Bird/Lizard eggs to moogle to get lettered eggs, Use Lettered eggs to make words for rewards.
+
+List of Words--
+- Chocobo - Choco Shield
+- Wind
+- Earth
+- Water - Egg Helm
+- Fire
+- Wind
+- Light
+- Dark
+- Ice
+- Wark - Choco Masque
+- Kweh - Choco Suit
+- Lucky
+- Sarut
+- Ronfa
+- Basty - Lamp Egg
+- Sandy - Wing Egg
+- Mog - Moogle Masque/Might Masque
+- Gusa - Clockwork Egg
+- Gob - Goblin Masque
