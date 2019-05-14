@@ -2,8 +2,8 @@ Trade Bird/Lizard eggs to moogle to get lettered eggs, Use Lettered eggs to make
 
 List of Words--
 
-Chocobo
-Wind
+- Chocobo
+- Wind
 Earth
 Water
 Fire
