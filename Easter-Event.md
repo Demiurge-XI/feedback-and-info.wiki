@@ -4,10 +4,10 @@ List of Words--
 
 - Chocobo
 - Wind
-Earth
-Water
-Fire
-Wind
-Light
-Dark
-Ice
+- Earth
+- Water
+- Fire
+- Wind
+- Light
+- Dark
+- Ice
