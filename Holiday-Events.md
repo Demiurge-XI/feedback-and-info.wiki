@@ -4,6 +4,7 @@
 | :--- | :--- | :--- | :--- |
 | To be announced | January 22nd | February 1st | -- |
 | To be announced | February 6th | February 20th | -- |
+| Egg Scramble Scrabble | March 20th | May 10th | -- |
 | Fishy Mithra | May 20th | August 20th | -- |
 | To be announced | June 22nd | July 18th | -- |
 | Catch that Turkey! | October 1st | November 30th | -- |
