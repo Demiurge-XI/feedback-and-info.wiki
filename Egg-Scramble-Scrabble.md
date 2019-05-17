@@ -19,18 +19,18 @@ GUSTA | Clockwork Egg
 SARUT | Hatchling Egg
 MOG   | Moogle Masque
 GOB   | Goblin Masque
-Fire  | Egg Lantern
-Earth | Egg Stool
-Water | Egg Helm
-Wind  | Egg Table
-Wind  | Egg Locker
-Ice   | Jeweled Egg
-Light | Prinseggstarta
-Dark  | Orphic Egg
-Lucky | Lucky Egg
+FIRE  | Egg Lantern
+EARTH | Egg Stool
+WATER | Egg Helm
+WIND  | Egg Table
+WIND  | Egg Locker
+ICE   | Jeweled Egg
+LIGHT | Prinseggstarta
+DARK  | Orphic Egg
+LUCKY | Lucky Egg
 ? | Colored Egg
-Wark  | Choco Masque
-Kweh  | Choco Suit
-Chocobo | Choco Shield
+WARK  | Choco Masque
+KWEH  | Choco Suit
+CHOCOBO | Choco Shield
 ? | Choco Shield +1 (NQ shield required)
 -- | Egg Buffet (Combine other Egg furnishings)
