@@ -7,7 +7,7 @@
 | [[Egg Scramble Scrabble]] | March 20th | May 10th | -- |
 | Fishy Mithra | May 20th | August 20th | -- |
 | To be announced | June 22nd | July 18th | -- |
-| Catch that Turkey! | October 1st | November 30th | -- |
+| [[Catch that Turkey!]] | October 1st | November 30th | -- |
 | [[Super Ghouls N-Ghosts]] | October 1st | November 30th | -- |
 | Xmas (to be renamed) | December 5th | January 5th | needs a catchy name (suggest one) |
 
