@@ -520,6 +520,7 @@ Other:
 | Item Name | Drop Chance |
 | --------- | ----------- |
 | Onion Harness | ??? |
+| Swamp Ore | ??? |
 
 # Event NM
 
