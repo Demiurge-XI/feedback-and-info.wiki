@@ -285,6 +285,7 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
+| Lacquer Tree Log | ??? |
 | Bloodwood Log | ??? |
 | Butterpear | ??? |
 
