@@ -285,8 +285,8 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| Lacquer Tree Log | ??? |
-| Bloodwood Log | ??? |
+| Lacquer Tree Log | Common |
+| Bloodwood Log | Rare |
 | Butterpear | ??? |
 
 ## Giddeus
@@ -483,10 +483,8 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| Gold Ore | ??? |
-| Gold Ore | ??? |
-| Silver Ore | ??? |
-| Colored Rocks | ??? |
+| Wurger | Very Rare |
+| Kunwu Ore | Very Rare |
 
 ## Yuhtunga Jungle 
 
