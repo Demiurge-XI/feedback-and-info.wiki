@@ -479,11 +479,14 @@ Other:
 **Spawn Method**: Mining <br />
 **Mob Type**: Rabbit <br />
 **Discovered By**: Rainbow <br />
-**Two Hour**: N/A
+**Two Hour**: Perfect Dodge
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Gold Ore | ??? |
+| Gold Ore | ??? |
+| Silver Ore | ??? |
+| Colored Rocks | ??? |
 
 ## Yuhtunga Jungle 
 
