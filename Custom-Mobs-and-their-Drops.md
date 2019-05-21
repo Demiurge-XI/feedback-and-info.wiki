@@ -270,13 +270,13 @@ Other:
 ### Mogtrap
 
 **Spawn Method**: Logging <br />
-**Mob Type**: ??? <br />
+**Mob Type**: Flytrap <br />
 **Discovered By**: <br />
 **Two Hour**: N/A
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Acorn | ??? |
 
 ## Ghelsba Outpost
 
