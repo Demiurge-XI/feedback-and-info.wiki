@@ -246,7 +246,11 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| Dogwood Log | ??? |
+| Ebony Log | Uncommon |
+| Dogwood Log | Rare |
+| Rosewood Log | Rare |
+| Mahogany Log | Rare |
+| Tora Hachimaki | Very Rare |
 
 ## Carpenters' Landing
 
