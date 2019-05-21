@@ -346,6 +346,7 @@ Other:
 | --------- | ----------- |
 | Jacaranda Log | ??? |
 | Tell's Crossbow | ??? |
+| Killer Crossbow | ??? |
 
 ## Korroloka Tunnel
 
