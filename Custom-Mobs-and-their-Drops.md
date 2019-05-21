@@ -345,6 +345,7 @@ Other:
 | Item Name | Drop Chance |
 | --------- | ----------- |
 | Jacaranda Log | ??? |
+| Teak Log | ??? |
 | Tell's Crossbow | ??? |
 | Killer Crossbow | ??? |
 
