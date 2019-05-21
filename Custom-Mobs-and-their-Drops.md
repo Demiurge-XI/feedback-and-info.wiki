@@ -287,7 +287,7 @@ Other:
 | --------- | ----------- |
 | Lacquer Tree Log | Common |
 | Bloodwood Log | Rare |
-| Butterpear | ??? |
+| Surviver | Very Rare |
 
 ## Giddeus
 
