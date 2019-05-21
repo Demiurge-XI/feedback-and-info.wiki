@@ -276,7 +276,8 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| Acorn | ??? |
+| Acorn | Common |
+| Sangha Earring | Very Rare |
 
 ## Ghelsba Outpost
 
