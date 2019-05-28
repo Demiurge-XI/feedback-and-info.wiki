@@ -479,6 +479,7 @@ Other:
 | --------- | ----------- |
 | Rosewood Log | Common |
 | Mahogany Log | ??? |
+| Butterpear | ??? |
 | Bloodwood Log | ??? |
 | Beastman Blood | Steal |
 
