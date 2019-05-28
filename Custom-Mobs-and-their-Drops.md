@@ -478,6 +478,8 @@ Other:
 | Item Name | Drop Chance |
 | --------- | ----------- |
 | Rosewood Log | Common |
+| Mahogany Log | ??? |
+| Bloodwood Log | ??? |
 | Beastman Blood | Steal |
 
 ## Yughott Grotto
