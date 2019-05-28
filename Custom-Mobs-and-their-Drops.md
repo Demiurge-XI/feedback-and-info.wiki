@@ -318,7 +318,7 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Bonze Cape | ??? |
 
 ## Ifrit's Cauldron
 
