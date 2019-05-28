@@ -477,7 +477,8 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| Rosewood Log | ??? |
+| Rosewood Log | Common |
+| Beastman Blood | Steal |
 
 ## Yughott Grotto
 
