@@ -312,9 +312,9 @@ Other:
 ### Exploding Curse
 
 **Spawn Method**: Mining <br />
-**Mob Type**: ??? <br />
+**Mob Type**: Djinn <br />
 **Discovered By**: <br />
-**Two Hour**: N/A
+**Two Hour**: Mighty Strikes, Manafont
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
@@ -504,7 +504,7 @@ Other:
 ### Bird Eater
 
 **Spawn Method**: Logging <br />
-**Mob Type**: Spider (TOAU) <br />
+**Mob Type**: Attercop <br />
 **Discovered By**: <br />
 **Two Hour**: Meikyo Suishi
 
