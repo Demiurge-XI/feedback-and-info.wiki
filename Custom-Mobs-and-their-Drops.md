@@ -470,14 +470,14 @@ Other:
 
 ### Man-Eater Moth
 
-**Spawn Method**: ??? <br />
-**Mob Type**: ??? <br />
+**Spawn Method**: Logging <br />
+**Mob Type**: Fluturini <br />
 **Discovered By**: <br />
-**Two Hour**: N/A
+**Two Hour**: Mighty Strikes
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Rosewood Log | ??? |
 
 ## Yughott Grotto
 
