@@ -454,6 +454,7 @@ Other:
 | --------- | ----------- |
 | Eggplant | ??? |
 | Pephredo Hive Chip | ??? |
+| Firefly | ??? |
 | Royal Jelly | Steal |
 
 ## Yhoator Jungle
