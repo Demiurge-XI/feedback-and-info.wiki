@@ -497,14 +497,15 @@ Other:
 
 ### Bird Eater
 
-**Spawn Method**: ??? <br />
-**Mob Type**: ??? <br />
+**Spawn Method**: Logging <br />
+**Mob Type**: Spider (TOAU) <br />
 **Discovered By**: <br />
-**Two Hour**: N/A
+**Two Hour**: Meikyo Suishi
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Mahogany Log | ??? |
+| Lacquer Tree Log | ??? |
 
 ### Ctenizidae
 
