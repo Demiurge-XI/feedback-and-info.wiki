@@ -518,6 +518,7 @@ Other:
 | Item Name | Drop Chance |
 | --------- | ----------- |
 | [Mokusa](https://ffxiclopedia.fandom.com/wiki/Mokusa) | ??? |
+| [Imperial Tea Leaves](https://ffxiclopedia.fandom.com/wiki/Imperial_Tea_Leaves) | ??? |
 
 ## Zeruhn Mines
 
