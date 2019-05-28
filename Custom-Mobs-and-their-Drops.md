@@ -517,8 +517,9 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| [Mokusa](https://ffxiclopedia.fandom.com/wiki/Mokusa) | ??? |
-| [Imperial Tea Leaves](https://ffxiclopedia.fandom.com/wiki/Imperial_Tea_Leaves) | ??? |
+| [Imperial Tea Leaves](https://ffxiclopedia.fandom.com/wiki/Imperial_Tea_Leaves) | Rare |
+| [Mokusa](https://ffxiclopedia.fandom.com/wiki/Mokusa) | Very Rare |
+| Rebel Earring | Very Rare |
 
 ## Zeruhn Mines
 
