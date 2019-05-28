@@ -468,6 +468,7 @@ Other:
 | --------- | ----------- |
 | Imperial Tea Leaves | ??? |
 | Coffee Cherries | ??? |
+| Beastman Blood | Steal |
 
 ### Man-Eater Moth
 
