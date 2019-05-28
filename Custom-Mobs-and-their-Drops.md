@@ -257,13 +257,14 @@ Other:
 ### Beetle-Eater
 
 **Spawn Method**: Logging <br />
-**Mob Type**: ??? <br />
+**Mob Type**: Red Bat <br />
 **Discovered By**: <br />
-**Two Hour**: N/A
+**Two Hour**: Meikyo SUishi
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Extra-fine File | ??? |
+| Beetle Blood | Steal |
 
 ## East Ronfaure
 
