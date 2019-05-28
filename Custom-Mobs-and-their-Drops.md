@@ -510,14 +510,14 @@ Other:
 
 ### Ctenizidae
 
-**Spawn Method**: ??? <br />
-**Mob Type**: ???  <br />
+**Spawn Method**: Harvesting <br />
+**Mob Type**: Diremite <br />
 **Discovered By**: <br />
-**Two Hour**: N/A
+**Two Hour**: Meikyo Suishi
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| [Mokusa](https://ffxiclopedia.fandom.com/wiki/Mokusa) | ??? |
 
 ## Zeruhn Mines
 
