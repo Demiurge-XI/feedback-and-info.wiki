@@ -459,14 +459,15 @@ Other:
 
 ### Deadly Swarm 
 
-**Spawn Method**: ??? <br />
-**Mob Type**: ??? <br />
+**Spawn Method**: Harvesting <br />
+**Mob Type**: Twitherym <br />
 **Discovered By**: <br />
-**Two Hour**: N/A
+**Two Hour**: Hundred Fists
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Imperial Tea Leaves | ??? |
+| Coffee Cherries | ??? |
 
 ### Man-Eater Moth
 
