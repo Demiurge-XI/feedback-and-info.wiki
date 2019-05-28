@@ -506,6 +506,7 @@ Other:
 | --------- | ----------- |
 | Mahogany Log | ??? |
 | Lacquer Tree Log | ??? |
+| Colibri Feather | Steal |
 
 ### Ctenizidae
 
