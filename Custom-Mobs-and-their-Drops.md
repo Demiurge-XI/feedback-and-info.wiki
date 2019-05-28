@@ -263,7 +263,7 @@ Other:
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| Extra-fine File | ??? |
+| Petrified Log | ??? |
 | Beetle Blood | Steal |
 
 ## East Ronfaure
