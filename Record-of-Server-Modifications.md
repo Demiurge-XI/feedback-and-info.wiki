@@ -1,6 +1,6 @@
 ## Listed in order of appearance in the commit log:
 * Added augments to starting Nation rings (match citizen race/city). See [this page](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Player-Guide:--Custom-Items-and-Equipment) for details.
-* Chaosbringer kill counts for DRK job quest display in the in the chat log.
+* Chaosbringer kill counts for DRK job quest display in the chat log.
 * Subjobs cap at 2/3 instead of 1/2 of main job level
 * Long cooldowns on NMs repops were shortened: most repops longer than 20 hrs became 3-6hrs
   * This happened with an update to prevent exploitation of server restarts by placing all timed pop NMs on cooldown at server start. Additionally HQ land kings were made force spawn. The NQ kings drop the pop items.
