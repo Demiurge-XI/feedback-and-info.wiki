@@ -409,11 +409,11 @@ Other:
 **Spawn Method**: Mining <br />
 **Mob Type**: Goblin <br />
 **Discovered By**: <br />
-**Two Hour**: N/A
+**Two Hour**: Mighty Strikes N/A
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Wootz Ore | Rare |
 
 ## Palborough Mines
 
