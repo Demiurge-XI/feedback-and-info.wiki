@@ -409,7 +409,7 @@ Other:
 **Spawn Method**: Mining <br />
 **Mob Type**: Goblin <br />
 **Discovered By**: <br />
-**Two Hour**: Mighty Strikes N/A
+**Two Hour**: Mighty Strikes
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
