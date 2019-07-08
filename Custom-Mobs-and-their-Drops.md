@@ -396,11 +396,13 @@ Other:
 **Spawn Method**: Mining <br />
 **Mob Type**: Moblin <br />
 **Discovered By**: <br />
-**Two Hour**: N/A
+**Two Hour**: Mighty Strikes
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
-| ??? | ??? |
+| Platinum Beastcoin | Steal |
+| Gothic Gauntlets | Very Rare |
+| Wootz Ore | Rare |
 
 ## Oldton Movalpolos
 
