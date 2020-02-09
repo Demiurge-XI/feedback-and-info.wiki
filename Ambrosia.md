@@ -1,5 +1,5 @@
 ## +7 or 7% _all the things!_ 
-##### Stock retail/DSP:  
+**Stock retail/DSP:**  
 MaxHP  
 MaxMP  
 STR  
@@ -18,7 +18,7 @@ MP when Resting
 Defens  
 Evasion  
 
-##### Custom:  
+**Custom:**  
 Magic Attack Bonus  
 Magic Defense Bonus  
 Magic Accuracy  
