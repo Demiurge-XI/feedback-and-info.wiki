@@ -33,8 +33,8 @@ Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
 Deathball | 100% | - | 100%
 Agaricus | 100% | - | 100%
 [Rearguard Mantle](http://ffxiclopedia.wikia.com/wiki/Rearguard_Mantle) | 10% | 1 | 12.5%
-[Agile Mantle](http://ffxiclopedia.wikia.com/wiki/Agile_Mantle) | 10% | 1 | | 22.5%
-[Earth Mantle](http://ffxiclopedia.wikia.com/wiki/Earth_Mantle) | 10% | 1 | | 65%
+[Agile Mantle](http://ffxiclopedia.wikia.com/wiki/Agile_Mantle) | 10% | 1 | 22.5%
+[Earth Mantle](http://ffxiclopedia.wikia.com/wiki/Earth_Mantle) | 10% | 1 | 65%
 Sobbing Fungus | - | - | (Steal)
 
 How to find: Lottery off Talking Tree
