@@ -7,9 +7,6 @@
 * [[Basic Server Info]]
 * [[Server Rules]]
 * [[List of known minor issues (don't report these)]]
-* [[Record of Server Modifications]]
-* Other [[Custom Additions]]
-* Custom [[Holiday Events]]
 * [[Expansion]] Pack Details
 
 ***
@@ -18,6 +15,8 @@
 * [[Modified-Items]]
 * [[Custom-Mobs-and-their-Drops]]
 * [[Customized synth/desynth recipes]]
+* Custom [[Holiday Events]]
+* [[Record of Server Modifications]]
 
 ***
 
