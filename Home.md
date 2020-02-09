@@ -14,6 +14,13 @@
 
 ***
 
+## Custom Additions
+* [[Modified-Items]]
+* [[Custom-Mobs-and-their-Drops]]
+* [[Customized synth/desynth recipes]]
+
+***
+
 ## Guides
 
 ### Getting Started
