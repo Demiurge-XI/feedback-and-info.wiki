@@ -1,4 +1,4 @@
-**+7 or 7% _all the things!_  **
+**+7 or 7% _all the things!_**  
 ##### Stock retail/DSP:  
 MaxHP  
 MaxMP  
