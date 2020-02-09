@@ -9,3 +9,5 @@
 
 ## Other
 * Mentor mode is automatically unlocked for Assistant GMs. Instead of the GM icon, you may toggle the giant letter M on and off.
+* To toggle mentor mode, type `/mentor` or specify the state with `/mentor on` or `/mentor off`
+* Try and cultivate positive relationships with the community and encourage players to grow their skills and become Mentors themselves via the in game system. Mentors may eventually be promoted to Assistant GMs.
