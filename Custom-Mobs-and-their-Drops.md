@@ -18,6 +18,7 @@ Item Name | Drop Chance
 Dryad Root | 26%
 Mistletoe | 20%
 Puffball | 5%
+Pine Nuts | (Steal)
 
 How to find: Timed pop. 
 
@@ -29,10 +30,12 @@ LV: Impossible to Gauge!
 
 Item Name | Drop Chance
 :---------|:---------:
-[Agile Mantle](http://ffxiclopedia.wikia.com/wiki/Agile_Mantle) | ???%
-[Earth Mantle](http://ffxiclopedia.wikia.com/wiki/Earth_Mantle) | ???%
-??? | ???%
-??? | ???%
+Deathball | 100%
+Agaricus | 100%
+[Rearguard Mantle](http://ffxiclopedia.wikia.com/wiki/Rearguard_Mantle) | 12.5%
+[Agile Mantle](http://ffxiclopedia.wikia.com/wiki/Agile_Mantle) | 22.5%
+[Earth Mantle](http://ffxiclopedia.wikia.com/wiki/Earth_Mantle) | 65%
+Sobbing Fungus | (Steal)
 
 How to find: Lottery off Talking Tree
 
@@ -45,10 +48,11 @@ LV: Impossible to Gauge!
 
 Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
 :---------|:---------:|:---------:|:---------:
-Carect Ring | ??? | ??? | ???
-agaricus mushroom | ??? | ??? | ???
-??? | ??? | ??? | ???
-??? | ??? | ??? | ???
+[Carect Ring](https://ffxiclopedia.fandom.com/wiki/Carect_Ring)  | 12% | 1 | 45%
+[Raise Rod](https://ffxiclopedia.fandom.com/wiki/Raise_Rod)  | 12% | 1 | 55%
+[Chanter's Staff](https://ffxiclopedia.fandom.com/wiki/Chanter%27s_Staff)  | 7.5% | 2 | 45%
+[Earth Wand](https://ffxiclopedia.fandom.com/wiki/Earth_Wand)  | 7.5% | 2 | 55%
+Silver Beastcoin | - | - | (Steal)
 
 How to find: Timed spawn near ?-?
 
@@ -56,7 +60,7 @@ _New Loot item_
 
 The following dropped for me on JAN/17/2019.  I have no idea what drop group this should be placed in.  - Raven
 
-[Carect Ring](https://ffxiclopedia.fandom.com/wiki/Carect_Ring) 
+
 
 ***
 
@@ -64,7 +68,8 @@ The following dropped for me on JAN/17/2019.  I have no idea what drop group thi
 **North Gustaberg** <br>
 **LV**: ??? <br>
 **How to find**: Trade Teeth to her creepy alter (made of teeth) a.k.a  the ??? point @  <**F-7**> 
-* 12 x [Sheep Teeth](https://ffxiclopedia.fandom.com/wiki/Sheep_Tooth) has been confirmed as a worthy sacrifice.   
+* 12 x [Sheep Teeth](https://ffxiclopedia.fandom.com/wiki/Sheep_Tooth) has been confirmed as a worthy sacrifice.  
+* Other "teeth"/"tooth" items may work. Chronos Tooth from Dynamis has been confirmed to work.
 
 **The real reason why you came looking**:
 
@@ -75,6 +80,7 @@ A bottled Pixie | 100%
 
 **Combat Notes**: 
 * Beware the Lethe Arrows!
+* May drop a substantial amount of gil. This has been confirmed to be based on the items used to spawn her.
 
 **Respawn**: 
 * The ???  point respawn instantly. 
@@ -87,20 +93,27 @@ A bottled Pixie | 100%
 **LV**: ??? <br>
 **How to find**: Trade A bottled Pixie to a rainbow-colored turd a.k.a  the ??? point @ approx. <**K-9**> 
 * Bottle the Tooth Fairy to sacrifice it to a Unicorn.  _Obviously, right?_   
+  * haha funny - if you check before the game informs you a fairy tail creature would recognize what the substance on the ground is. The fairy calls you a dummy for not knowing, and then makes her escape while you deal with the NM.
 
 **The real reason why you came looking**:
 
 Item Name | Drop Chance
 :---------|:---------:
+Unicorn Horn | 100%
+Siren's Hair | ???%
+Sagittarius Bow | ???%
+Hauteclaire | ???%
+Phantasmal Abjuration: Legs | ???%
+Hadean Abjuration: Legs | ???%
+Galateia | ???%
 Divine Log | ???%
-Unicorn Horn | ???%
-Caract Choker | ???%
-Saggitarius' Bow | ???%
+Damascus Ingot | ???%
+Damascene Cloth | ???%
+Caract Chocker | ???%
 Behemoth Hide | ???%
-??? | ???%
 
 **Combat Notes**: 
-* Beware of **_Scintillent Lance_** - It can damn-near one-shot you, and goes through shadows.
+* Beware of **_Scintillent Lance_** - It can damn-near one-shot you, and goes through shadows. It is magical Light elemental damage, so prepare accordingly!
 
 **Respawn**: 
 * The ??? point respawns with a slight delay (possibly 5 or so minutes). 
