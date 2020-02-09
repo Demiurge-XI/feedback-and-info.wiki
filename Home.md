@@ -12,7 +12,7 @@
 ***
 
 ## Custom Additions
-* [[Modified-Items]]
+* [[Modified Items]]
 * [[Custom Mobs and their Drops]]
 * [[Customized synth/desynth recipes]]
 * [[Custom Holiday Events | Holiday Events]]
