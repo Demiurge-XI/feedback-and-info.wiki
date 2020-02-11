@@ -7,7 +7,7 @@
 * [[Basic Server Info]]
 * [[Server Rules]]
 * [[List of known minor issues (don't report these)]]
-* [[Expansion]] Pack Details
+* [[Expansion Pack Details | Expansion]]
 
 ***
 
