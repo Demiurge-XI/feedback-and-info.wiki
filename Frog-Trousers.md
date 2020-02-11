@@ -5,4 +5,4 @@ MNK / WHM / RDM / THF / PLD / BST / BRD / <br>
 DRG / SMN / BLU / COR / PUP / DNC / RUN<br>
 
 Hidden Effect:
-Deluge Spikes (20 dmg, 20% activation rate)
+Deluge Spikes (power: 20, activation rate: 20%)
