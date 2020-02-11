@@ -6,7 +6,7 @@ _Note1: The original effects are still given, the custom effects are an addition
 * [[Fortune Fruit]]
 
 ## Modified Equipment
-* [[item name here]]
+* [[Frog Trousers]]
 * [[item name here]]
 * [[item name here]]
 * [[item name here]]
