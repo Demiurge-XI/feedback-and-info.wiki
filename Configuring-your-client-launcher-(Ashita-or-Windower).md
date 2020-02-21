@@ -51,7 +51,7 @@ You can download the latest Windower client from [this link.](http://update.wind
 ### To configure Windower to connect to demiurge, please take these steps: 
 **Note**: Windows users, you will likely be prompted by UAC (User Account Controller) when you open the file.  It's in your best interest to always r-click the shortcut and run as an administrator to make sure your settings are saved. 
 
-1. Open the foler that you installed Windower in and locate the settings.xml file. 
+1. Open the folder that you installed Windower in and locate the settings.xml file. 
 2. Open it in a program such as Notepad or Notepad++ to edit it
 3. Add a new profile setting with the information and then save your file.
 ```
