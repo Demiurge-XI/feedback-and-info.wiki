@@ -16,7 +16,7 @@ For demiurge and other private servers, you will need some way to connect to the
 ### Where can I get it, or what is Ashita all about?
 You can download the Ashita 3 client from [this link.](http://git.ashita.atom0s.com/Ashita/Ashitav3-Launcher/raw/master/Ashita.exe). 
 
-**Note**: the link above will start the exe download, so if your browser doesn't like it, or if you would like more information about Ashita itself, please visit [Atom0s.com](http://ashita.atom0s.com) or you can visit this post [Bluegartr forum post by Atm0s](https://www.bluegartr.com/threads/129582-Ashita-v3-(Windower-Alternative))
+**Note**: the link above will start the exe download, so if your browser doesn't like it, or if you would like more information about Ashita itself, please visit [Atom0s.com](http://ashita.atom0s.com) or you can visit this post [Bluegartr forum post by Atom0s](https://www.bluegartr.com/threads/129582-Ashita-v3-(Windower-Alternative))
 
 ### To configure Ashita 3 to connect to demiurge, please take these steps: 
 **Note**: Windows users, you will likely be prompted by UAC (user account controller) when you open the file.  It's in your best interest to always r-click the shortcut and run as an administrator to make sure your settings are saved. 
