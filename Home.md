@@ -23,7 +23,7 @@
 ## Guides
 
 ### Getting Started
-* [[Client Installation / Client Updates]]
+* [[Client Installation & Client Updates | Client-Installation-and-Client-Updates]]
 * [[Configuring your client launcher (Ashita or Windower)]]
 * [[Renamer List]]
 
