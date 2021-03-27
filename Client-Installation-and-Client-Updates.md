@@ -1,5 +1,5 @@
 ## Client Installation
-Prerequisites
+#### Prerequisites
 * An archive opening program, such as [7-zip](http://www.7-zip.org/download.html).
 * MSVC runtimes x86 version (if you get errors about a missing DLL, you are missing a runtime) <br> As time goes on and programs get updated, the version required can change: 2015, 2017, etc. <br> Generally searching the error message will tell you which version the program is expecting. <br> Depending on what operating system you use, you may already have a newer version of these runtimes.
 * A compatible version of the loader.<br>One comes with Ashita. If you are a windower user you can either download one separately [here](https://github.com/Demiurge-DSP/xiloader/releases/).<br>...Or just use the one from ashita with windower, it'll work.
@@ -8,13 +8,13 @@ Prerequisites
 _Todo: cleanup this section, deprecate old DSP pages<br>_
 If you need help or are looking for installation assistance, please visit the [DSP Client Install Guide](https://wiki.dspt.info/index.php/Configuring_Your_Client)
 
-Basic outline of steps include
+#### Basic outline of steps include
 * Installing the game from the CDs or the online install file
 * Updating the game files for the first time
 * Preforming the Check Files on FFXI (not PoL) and patching
 * Setting up a way to connect to the server via [Ashita or Windower](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Configuring-your-client-launcher-(Ashita-or-Windower)) 
 * Downloading your copy of the xiloader. 
-  * Making sure you have installed the MSVC 2015 Runtimes x86 version for the xiloader
+  * Making sure you have installed the MSVC 2015/2017 x86 version runtimes for the xiloader
 
 You may also run into some errors if this is your first time. So make sure you check the [DSP Client Install Guide](https://wiki.dspt.info/index.php/Configuring_Your_Client#Common_Errors) for the three Dynamic Link Library files listed.  Chances are if Windower or Ashita are not working and you have already used the **r-click** -> **run as admin** steps, you may need the three **.dll** files found in the Common Errors section of the linked page. 
 
@@ -41,6 +41,5 @@ Now browse into ROM, then into a directory just named the number 0
 **DISCLAIMER: Removing rom/0/0.dat has worked for thousands of people without issue. Not all files get found and replaced by the updater process, so do not listen to anyone telling you to delete a different file. These instructions have always worked if they were followed correctly. I cannot be held responsible if you screw up your client and have to reinstall from scratch. :smile:**
 
 
-## ROM Sets
-
-If you are looking for the ROM sets, please visit [this page for the most recent files](http://9994.jumpingcrab.com/xi.html)
+## ROM/dat Sets
+If you are looking for ROM/dat file sets, please visit [9994.jumpingcrab.com](http://9994.jumpingcrab.com/xi.html) or [tehkrizz.net](http://tehkrizz.net/FFXI/downloads.php)
