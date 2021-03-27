@@ -5,7 +5,7 @@
 * A compatible version of the loader.<br>One comes with Ashita. If you are a windower user you can either download one separately [here](https://github.com/Demiurge-DSP/xiloader/releases/).<br>...Or just use the one from ashita with windower, it'll work.
 * If a fresh install that has never updated, you will need [this patch](https://yadi.sk/d/6qZuTFf73QmV9a).
 
-_Todo: cleanup this section, deprecate old DSP pages<br>_
+_Todo: cleanup, deprecate old DSP pages<br>_
 If you need help or are looking for installation assistance, please visit the [DSP Client Install Guide](https://wiki.dspt.info/index.php/Configuring_Your_Client)
 
 #### Basic outline of steps include
