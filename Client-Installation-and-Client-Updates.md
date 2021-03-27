@@ -1,7 +1,7 @@
 ## Client Installation
 #### Prerequisites
 * An archive opening program, such as [7-zip](http://www.7-zip.org/download.html).
-* MSVC runtimes x86 version (if you get errors about a missing DLL, you are missing a runtime) <br> As time goes on and programs get updated, the version required can change: 2015, 2017, etc. <br> Generally searching the error message will tell you which version the program is expecting. <br> Depending on what operating system you use, you may already have a newer version of these runtimes.
+* MSVC x86 version runtimes - even if your OS is 64bit (if you get errors about a missing DLL, you are missing a runtime) <br> As time goes on and programs get updated, the version required can change: 2015, 2017, etc. <br> Generally searching the error message will tell you which version the program is expecting. <br> Depending on what operating system you use, you may already have a newer version of these runtimes.
 * A compatible version of the loader.<br>One comes with Ashita. If you are a windower user you can either download one separately [here](https://github.com/Demiurge-DSP/xiloader/releases/).<br>...Or just use the one from ashita with windower, it'll work.
 * If a fresh install that has never updated, you will need [this patch](https://yadi.sk/d/6qZuTFf73QmV9a).
 
