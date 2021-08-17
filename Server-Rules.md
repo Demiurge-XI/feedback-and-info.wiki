@@ -23,7 +23,7 @@ As of MAR-17-2018
 **Q.** Is there a limit to how many accounts I can have logged in? <br>
 **A.** Not at this time. But some information that you should be aware of. 
 
-Generally, other servers may have a no multi-boxing policy with regards to Dyna or Limbus. This is due to the coding of how map servers are handled on DSP. 
+Generally, other servers may have a no multi-boxing policy with regards to Dyna or Limbus. This is due to the coding of how map servers are handled on the upstream codebase all servers share. 
 
 For Demiurge, the following comment was shared in Discord.  
 

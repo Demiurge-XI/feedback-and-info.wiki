@@ -1,4 +1,4 @@
-Did something happened that you didn't expect? Perhaps the WIKI said something should work but it doesn't? You may have come across a bug, or the WIKI page is showing you the retail details which may not be in line with DSP's current coding. 
+Did something happened that you didn't expect? Perhaps the WIKI said something should work but it doesn't? You may have come across a bug, or the WIKI page is showing you the retail details which may not be in line with LSB's current coding. 
 
 ## Did I find a bug?
 
@@ -6,17 +6,17 @@ If you are not sure, you have a few options for checking if this is a known bug.
 
 ### I'm not sure. 
 
-When in doubt, ask in Discord if you are not sure or you have a question about an [open issue](https://github.com/DarkstarProject/darkstar/issues?q=is%3Aopen+is%3Aissue) for DSP bug to see if that may be causing your problem. 
+When in doubt, ask in Discord if you are not sure or you have a question about an [open issue](https://github.com/LandS/Server/issues?q=is%3Aopen+is%3Aissue) for LSB bug to see if that may be causing your problem. 
 
 
-### Is this a known DSP/Demiurge Issue?
-First and most common step is to check if this was already reported and is an [open issue](https://github.com/DarkstarProject/darkstar/issues) (on DSP).
+### Is this a known LSB/Demiurge Issue?
+First and most common step is to check if this was already reported and is an [open issue](https://github.com/LandS/Server/issues) (on LSB).
 
 Unique issues to Demiurge can be found [here](https://github.com/Demiurge-DSP/feedback-and-info/issues) and the WIKI has a [known issues](https://github.com/Demiurge-DSP/feedback-and-info/wiki/List-of-known-minor-issues-%28don%27t-report-these%29) guide. 
 
 ### Is this an issue with retail data vs. server era code?
 
-For general issues, something to note is that Darkstar Project (or DSP for short) is not up to date with all the changes retail has had over the years, and much of the existing DSP code is tailored to an older era. This is important when you are looking at a WIKI page as most current FFXI wiki pages are displaying details and changes for the current retail version of the game. If the quest is not matching modern retail, this would need to be updated in DSP itself. You may need to check the WIKI's history page for details around the server's "Era" or game expansion time-frame. This is a good first step for situations such as quests not working. 
+For general issues, something to note is that LandSandBoat Project (or LSB for short) is not up to date with all the changes retail has had over the years, and much of the existing LSB code is tailored to an older era. This is important when you are looking at a WIKI page as most current FFXI wiki pages are displaying details and changes for the current retail version of the game. If the quest is not matching modern retail, this would need to be updated in LSB itself. You may need to check the WIKI's history page for details around the server's "Era" or game expansion time-frame. This is a good first step for situations such as quests not working. 
 
 1. Locate the _Edit_ button on the Wiki Page and click the down arrow to expand the options menu
 2. Select _History_ from the sub menu. 
@@ -25,8 +25,8 @@ For general issues, something to note is that Darkstar Project (or DSP for short
 
 ## Reporting a Bug
 
-### DSP Report
-For help reporting an DSP server update/bug, you can ask for help in Discord for what to include in your reports if you are not sure. 
+### LSB Report
+For help reporting an LSB server update/bug, you can ask for help in Discord for what to include in your reports if you are not sure. 
 
 ### Demiurge Report
 If it turns out that you found a bug, or want to offer feedback/suggestions for our server, **[please start here]( https://github.com/Demiurge-DSP/feedback-and-info/blob/master/README.md)** 
@@ -54,7 +54,7 @@ DO NOT REMOVE OR CHANGE THE PRE-FORMATTED TEXT! -->
 
 - [ ] **I understand that I should fill in with an x or check these boxes for yes/no**  
 - [ ] **I understand that using the AT `@` symbol tells github to notify a user of that name**  
-- [ ] **I understand that I** **_should not_** **use this form to report missing features or general bugs with Darkstar**  
+- [ ] **I understand that I** **_should not_** **use this form to report missing features or general bugs with LandSandBoat**  
 - [ ] **I understand that if this is reporting a bug specific to this server I need to be very detailed, including info such as but not limited to my position and the date and time of occurrence, any NPC or items involved, etc. etc.**  
 ```
 > **Reminder**: Failure to provide information asked for in this template or removing the formatting characters may result in your issue being closed without warning or response!

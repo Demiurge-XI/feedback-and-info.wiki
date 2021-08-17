@@ -1,3 +1,7 @@
+# This page is now very obsolete.
+
+----
+
 # Demiurge BCNM/KSNM Status
 This is a list of [current BCNM/KSNMs](https://github.com/DarkstarProject/darkstar/issues/2782) that work on DSP and as such are live on Demiurge. 
 

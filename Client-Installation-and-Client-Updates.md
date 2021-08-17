@@ -5,8 +5,8 @@
 * A compatible version of the loader.<br>One comes with Ashita. If you are a windower user you can either download one separately [here](https://github.com/Demiurge-DSP/xiloader/releases/).<br>...Or just use the one from ashita with windower, it'll work.
 * If a fresh install that has never updated, you will need [this patch](https://yadi.sk/d/6qZuTFf73QmV9a).
 
-_Todo: cleanup, deprecate old DSP pages<br>_
-If you need help or are looking for installation assistance, please visit the [DSP Client Install Guide](https://wiki.dspt.info/index.php/Configuring_Your_Client)
+_Todo: cleanup, deprecate old LSB pages<br>_
+If you need help or are looking for installation assistance, please visit the [LSB Client Install Guide](https://wiki.LSBt.info/index.php/Configuring_Your_Client)
 
 #### Basic outline of steps include
 * Installing the game from the CDs or the online install file
@@ -16,7 +16,7 @@ If you need help or are looking for installation assistance, please visit the [D
 * Downloading your copy of the xiloader. 
   * Making sure you have installed the MSVC 2015/2017 x86 version runtimes for the xiloader
 
-You may also run into some errors if this is your first time. So make sure you check the [DSP Client Install Guide](https://wiki.dspt.info/index.php/Configuring_Your_Client#Common_Errors) for the three Dynamic Link Library files listed.  Chances are if Windower or Ashita are not working and you have already used the **r-click** -> **run as admin** steps, you may need the three **.dll** files found in the Common Errors section of the linked page. 
+You may also run into some errors if this is your first time. So make sure you check the [LSB Client Install Guide](https://wiki.LSBt.info/index.php/Configuring_Your_Client#Common_Errors) for the three Dynamic Link Library files listed.  Chances are if Windower or Ashita are not working and you have already used the **r-click** -> **run as admin** steps, you may need the three **.dll** files found in the Common Errors section of the linked page. 
 
 ## Client patch steps (using POL)
 * Step 1.<br>Open playonline viewer (NOT ashita/windower - open POL directly).
