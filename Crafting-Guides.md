@@ -9,6 +9,6 @@
 * placeholder
 
 ## Recommended Recipes and Craft Leveling
+* [[Crafting Overview (player guide)]]
 * [Recommended **CraftHere** recipes by **PlayerNameHere**](Crafting-Guides/PlayerNameHere-shortTitleHere)
-* placeholder
 * placeholder
