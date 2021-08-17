@@ -54,7 +54,7 @@ You can download the latest Windower client from [this link.](http://update.wind
 1. Open the folder that you installed Windower in and locate the settings.xml file. 
 2. Open it in a program such as Notepad or Notepad++ to edit it
 3. Add a new profile setting with the information and then save your file.
-```
+```xml
  <profile name="Demiurge">
     <consolekey>Insert</consolekey>
     <windowmode>Window</windowmode>
