@@ -1,5 +1,6 @@
 **Getting Started:**<br>
 * [Demiurge Server Home](http://demiurge.pw) <br>
+* [Demiurge Wiki Home](https://github.com/Demiurge-DSP/feedback-and-info/wiki) <br>
 * [Discord Channel](https://discord.gg/SSU3HMq) <br>
 * [Server Rules](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Server-Rules) <br>
 * [Server Features](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Record-of-Server-Modifications)
