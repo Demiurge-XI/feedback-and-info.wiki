@@ -5,7 +5,7 @@
 * [Server Features](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Record-of-Server-Modifications)
 
 **Set Up Guides:**
-* [Client Install & Update](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Client-Installation---Client-Updates)
+* [Client Install & Update](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Client-Installation-and-Client-Updates)
 * [Client Launcher (How to connect)](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Configuring-your-client-launcher-(Ashita-or-Windower))
 * [Renamer List](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Renamer-List)
 
