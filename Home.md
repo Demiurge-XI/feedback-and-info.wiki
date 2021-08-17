@@ -31,7 +31,7 @@
 * [[Reporting bugs]]
 * [[Getting along with other players]]
 * [[Crafting Guides]]
-* [[EXP Solo, Duo and Party Camp Suggestions | EXP---Solo,-Duo-and-Party-Camp-Suggestions]]
+* [[EXP Guide: Solo, Duo and Party Camp Suggestions | EXP-Camp-Suggestions-for-solo-duo-and-party]]
 
 ### GM Guides (**Public** Guides written by GMs, for GMs)
 * [[The responsibilities of an Assistant GM]]
