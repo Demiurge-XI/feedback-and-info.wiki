@@ -30,6 +30,7 @@
 ### Player Guides (Guides written by players, for players)
 * [[Reporting bugs]]
 * [[Getting along with other players]]
+* [[Gearing Guides]]
 * [[Crafting Guides]]
 * [[EXP Guide: Solo, Duo and Party Camp Suggestions | EXP-Camp-Suggestions-for-solo-duo-and-party]]
 
