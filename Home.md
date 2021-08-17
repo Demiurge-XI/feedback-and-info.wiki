@@ -14,7 +14,7 @@
 ## Custom Additions
 * [[Modified Items]]
 * [[Custom Mobs and their Drops]]
-* [[Customized synth and desynth recipes]]
+* [[Customized synth & desynth recipes| Customized-synth-and-desynth-recipes]]
 * [[Custom Holiday Events | Holiday Events]]
 * [[Record of Server Modifications]]
 
