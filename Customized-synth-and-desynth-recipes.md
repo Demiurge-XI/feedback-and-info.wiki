@@ -17,7 +17,7 @@ Desynthesis is the same, but item name is what you are taking apart, materials a
 |  |  |  |  |
 | --------------- | --------------- | --------------- | --------------- |
 | **Toreador's Cape** | Desynth| Wind Crystal | N/A |
-| Alchemy (95) | N/A | N/A | N/A |
+| Leather Craft (19) | N/A | N/A | N/A |
 | NQ: Eltoro Leather x1 | HQ: Eltoro Leather x2 | HQ2: Eltoro Leather x3 | H3Q: Eltoro Leather x4 |
 | N/A | N/A |  N/A | N/A |
 |  |  |  |  |
