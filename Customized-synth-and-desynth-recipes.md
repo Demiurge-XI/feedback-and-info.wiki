@@ -11,8 +11,6 @@
 Desynthesis is the same, but item name is what you are taking apart, materials are what you are receiving on success.
 
 ***
-***
-
 
 |  |  |  |  |
 | --------------- | --------------- | --------------- | --------------- |
