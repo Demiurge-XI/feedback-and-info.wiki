@@ -1,4 +1,4 @@
-# This page lists custom synth recipes. Please use the following template when adding items to this page:
+## This page lists custom synth recipes. Please use the following template when adding items to this page:
 ```md
 |  |  |  |  |
 | **Item Name** | Synth/Desynth | Crystal | Key Item |
