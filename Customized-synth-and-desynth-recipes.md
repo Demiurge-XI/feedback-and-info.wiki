@@ -48,17 +48,17 @@
 | Psychoanima | Hysteroanima |  Terroanima | N/A |
 |  |  |  |  |
 | **Netherspirit Chain** | Synth| Fire Crystal | N/A |
-| Aluminum (95) | N/A | N/A | N/A |
-| Darksteel Chain | Dark Anima | Photoanima | Shakudo Ingot |
+| Smithing (95) | N/A | N/A | N/A |
+| Aluminum Chain | Dark Anima | Photoanima | Shakudo Ingot |
 | Psychoanima | Hysteroanima |  Terroanima | N/A |
 |  |  |  |  |
 | **Nethercant Chain** | Synth| Fire Crystal | N/A |
-| Aluminum (95) | N/A | N/A | N/A |
+| Smithing (95) | N/A | N/A | N/A |
 | Platinum Chain | Dark Anima | Photoanima | Shakudo Ingot |
 | Psychoanima | Hysteroanima |  Terroanima | N/A |
 |  |  |  |  |
 | **Netherpact Chain** | Synth| Fire Crystal | N/A |
-| Aluminum (95) | N/A | N/A | N/A |
+| Smithing (95) | N/A | N/A | N/A |
 | Brass Chain | Dark Anima | Photoanima | Shakudo Ingot |
 | Psychoanima | Hysteroanima |  Terroanima | N/A |
 
