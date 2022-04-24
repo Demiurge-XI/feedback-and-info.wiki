@@ -1,4 +1,4 @@
-# Annual Event Calendar 
+# Annual Event Calendar
 
 | Event | Start | End | Notes |
 | :--- | :--- | :--- | :--- |
@@ -19,7 +19,7 @@
 
 Trade Bird/Lizard eggs to moogle to get lettered eggs, Use Lettered eggs to make words for rewards.
 
-For a list of words and rewards please visit, [Egg Scramble Scrabble](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Egg-Scramble-Scrabble)
+For a list of words and rewards please visit, [Egg Scramble Scrabble](https://github.com/Demiurge-XI/feedback-and-info/wiki/Egg-Scramble-Scrabble)
 
 ***
 
@@ -27,7 +27,7 @@ For a list of words and rewards please visit, [Egg Scramble Scrabble](https://gi
 
 The Autumn Event is set to run from October 20, 2018 at midnight through November 20, 2018 at midnight.
 
-* **Objective**: 
+* **Objective**:
 * Defeat the evil Super Ghoul and his Negative energy Ghosts!
 * Catch the escaped turkey! He's terribly fast and can roam the entire zone, so good luck! (not level capped this year)
 
@@ -42,6 +42,6 @@ The Christmas Event is set to run from December 5, 2018 though January 5, 2019!
 > **Goblin:** Is not my fault! Your mookle magic was too stronk! You mookles try to use magic to do everything.<br>
 > **Moogle:** I want a kupoing refund! Hey, adventurer, stop that tree! It carried off all the gifts!<br>
 
-* **Objective**:  
+* **Objective**:
 
 Kill the Twinkling Treant and his friendly gift boxes, to get the toys and other fun items back!  Once complete, return to the Moogle and Goblin to claim your prize!

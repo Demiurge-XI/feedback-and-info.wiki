@@ -20,7 +20,7 @@ Mistletoe | 20%
 Puffball | 5%
 Pine Nuts | (Steal)
 
-How to find: Timed pop. 
+How to find: Timed pop.
 
 
 ### MegaloCordyceps
@@ -67,8 +67,8 @@ The following dropped for me on JAN/17/2019.  I have no idea what drop group thi
 ### Tooth Fairy
 **North Gustaberg** <br>
 **LV**: ??? <br>
-**How to find**: Trade Teeth to her creepy alter (made of teeth) a.k.a  the ??? point @  <**F-7**> 
-* 12 x [Sheep Teeth](https://ffxiclopedia.fandom.com/wiki/Sheep_Tooth) has been confirmed as a worthy sacrifice.  
+**How to find**: Trade Teeth to her creepy alter (made of teeth) a.k.a  the ??? point @  <**F-7**>
+* 12 x [Sheep Teeth](https://ffxiclopedia.fandom.com/wiki/Sheep_Tooth) has been confirmed as a worthy sacrifice.
 * Other "teeth"/"tooth" items may work. Chronos Tooth from Dynamis has been confirmed to work.
 
 **The real reason why you came looking**:
@@ -78,12 +78,12 @@ Item Name | Drop Chance
 A bottled Pixie | 100%
 ??? | ???%
 
-**Combat Notes**: 
+**Combat Notes**:
 * Beware the Lethe Arrows!
 * May drop a substantial amount of gil. This has been confirmed to be based on the items used to spawn her.
 
-**Respawn**: 
-* The ???  point respawn instantly. 
+**Respawn**:
+* The ???  point respawn instantly.
 * If you wipe, you have approx. 3 minutes before she despawns.
 
 ***
@@ -91,8 +91,8 @@ A bottled Pixie | 100%
 ### Unicorn
 **The Sanctuary of Zi'tah** <br>
 **LV**: ??? <br>
-**How to find**: Trade A bottled Pixie to a rainbow-colored turd a.k.a  the ??? point @ approx. <**K-9**> 
-* Bottle the Tooth Fairy to sacrifice it to a Unicorn.  _Obviously, right?_   
+**How to find**: Trade A bottled Pixie to a rainbow-colored turd a.k.a  the ??? point @ approx. <**K-9**>
+* Bottle the Tooth Fairy to sacrifice it to a Unicorn.  _Obviously, right?_
   * haha funny - if you check before the game informs you a fairy tail creature would recognize what the substance on the ground is. The fairy calls you a dummy for not knowing, and then makes her escape while you deal with the NM.
 
 **The real reason why you came looking**:
@@ -112,11 +112,11 @@ Damascene Cloth | ???%
 Caract Chocker | ???%
 Behemoth Hide | ???%
 
-**Combat Notes**: 
+**Combat Notes**:
 * Beware of **_Scintillent Lance_** - It can damn-near one-shot you, and goes through shadows. It is magical Light elemental damage, so prepare accordingly!
 
-**Respawn**: 
-* The ??? point respawns with a slight delay (possibly 5 or so minutes). 
+**Respawn**:
+* The ??? point respawns with a slight delay (possibly 5 or so minutes).
 
 ***
 
@@ -150,7 +150,7 @@ How to find: ???
 
 ***
 
-### Wind Dwagon 
+### Wind Dwagon
 **Dwagons' Awery (not the actual spelling of this zone!)**
 
 LV: 77-79
@@ -179,7 +179,7 @@ LV: 57-59
 Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
 :---------|:---------:|:---------:|:---------:
 Dragon Talon | 6% | n/a | n/a
-Dragon Scale | 10% | n/a | 
+Dragon Scale | 10% | n/a |
 2nd Dragon Scale | 1% | n/a | n/a
 Dragon Bone | 20% | 1 | 15%
 Dragon Blood | 20% | 1 | 85%
@@ -216,15 +216,15 @@ How to find: ???
 
 # HELM NM
 
-HELM or **H**arvesting, **E**xcavating, **L**ogging, **M**ining as it's also known has been customized to allow you to Harvest, Excavate, Log, or Mine up creatures and attack you for ruining their home or burrow.  **You evil person you!** 
+HELM or **H**arvesting, **E**xcavating, **L**ogging, **M**ining as it's also known has been customized to allow you to Harvest, Excavate, Log, or Mine up creatures and attack you for ruining their home or burrow.  **You evil person you!**
 
-## What you should know. 
+## What you should know.
 
-Drops: 
+Drops:
 * Several uncommon items as a common drop
 * A few rare items at a medium rate
-* A couple low rare special items (like the gear) 
-  * For a list of gear with augments please check out [this link](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Player-Guide:--Custom-Items-and-Equipment#helm-nm-drops)
+* A couple low rare special items (like the gear)
+  * For a list of gear with augments please check out [this link](https://github.com/Demiurge-XI/feedback-and-info/wiki/Player-Guide:--Custom-Items-and-Equipment#helm-nm-drops)
 * A few normally not even obtainable helm items at a better rate than you'd get helming for it
 
 Other:
@@ -475,7 +475,7 @@ Other:
 
 ## Yhoator Jungle
 
-### Deadly Swarm 
+### Deadly Swarm
 
 **Spawn Method**: Harvesting <br />
 **Mob Type**: Twitherym <br />
@@ -517,7 +517,7 @@ Other:
 | Wurger | Very Rare |
 | Kunwu Ore | Very Rare |
 
-## Yuhtunga Jungle 
+## Yuhtunga Jungle
 
 ### Bird Eater
 
@@ -563,49 +563,49 @@ Other:
 
 
 ### Fishy Mithra
-**West Ronfaure, East Ronfaure, North Gustaberg**  
+**West Ronfaure, East Ronfaure, North Gustaberg**
 **South Gustaberg, West Sarutabaruta, East Sarutabaruta**
 
 LV: Impossible to Gauge!
 
 Item Name | Drop Chance
 :---------|:---------:
-[Lotus Katana](http://ffxiclopedia.wikia.com/wiki/Lotus_Katana)| ???% 
-[Hardwood Katana](http://ffxiclopedia.wikia.com/wiki/Hardwood_Katana) | ???% 
+[Lotus Katana](http://ffxiclopedia.wikia.com/wiki/Lotus_Katana)| ???%
+[Hardwood Katana](http://ffxiclopedia.wikia.com/wiki/Hardwood_Katana) | ???%
 [Federation Stables Scarf](http://ffxiclopedia.wikia.com/wiki/Federation_Stable_Scarf) | ???%
 [Kingdom Stable Collar](http://ffxiclopedia.wikia.com/wiki/Kingdom_Stable_Collar) | ???%
-[Bonbori](http://ffxiclopedia.wikia.com/wiki/Bonbori) | ???% 
-[Festival Dolls](http://ffxiclopedia.wikia.com/wiki/Festival_Dolls) | ???% 
+[Bonbori](http://ffxiclopedia.wikia.com/wiki/Bonbori) | ???%
+[Festival Dolls](http://ffxiclopedia.wikia.com/wiki/Festival_Dolls) | ???%
 [Katana-kazari](http://ffxiclopedia.wikia.com/wiki/Katana-kazari) | ???%
 [Seafood Stew](http://ffxiclopedia.wikia.com/wiki/Seafood_Stew) | ???%
-[Tarutaru Mochi](http://ffxiclopedia.wikia.com/wiki/Tarutaru_Mochi) | ???% 
-[Elvaan Mochi](http://ffxiclopedia.wikia.com/wiki/Elvaan_Mochi)| ???% 
-[Hume Mochi](http://ffxiclopedia.wikia.com/wiki/Hume_Mochi) | ???% 
-[Galka Mochi](http://ffxiclopedia.wikia.com/wiki/Galka_Mochi) | ???% 
-[Mithran Rice Cake](http://ffxiclopedia.wikia.com/wiki/Mithran_Rice_Cake) | ???% 
-[Tarutaru Rice Cake](http://ffxiclopedia.wikia.com/wiki/Tarutaru_Rice_Cake) | ???% 
-[Bastore Bream](http://ffxiclopedia.wikia.com/wiki/Bastore_Bream) | ???% 
-[Gold Lobster](http://ffxiclopedia.wikia.com/wiki/Gold_Lobster) | ???% 
-[Gold Carp](http://ffxiclopedia.wikia.com/wiki/Gold_Carp) | ???% 
-[Nebimonite](http://ffxiclopedia.wikia.com/wiki/Nebimonite) | ???% 
+[Tarutaru Mochi](http://ffxiclopedia.wikia.com/wiki/Tarutaru_Mochi) | ???%
+[Elvaan Mochi](http://ffxiclopedia.wikia.com/wiki/Elvaan_Mochi)| ???%
+[Hume Mochi](http://ffxiclopedia.wikia.com/wiki/Hume_Mochi) | ???%
+[Galka Mochi](http://ffxiclopedia.wikia.com/wiki/Galka_Mochi) | ???%
+[Mithran Rice Cake](http://ffxiclopedia.wikia.com/wiki/Mithran_Rice_Cake) | ???%
+[Tarutaru Rice Cake](http://ffxiclopedia.wikia.com/wiki/Tarutaru_Rice_Cake) | ???%
+[Bastore Bream](http://ffxiclopedia.wikia.com/wiki/Bastore_Bream) | ???%
+[Gold Lobster](http://ffxiclopedia.wikia.com/wiki/Gold_Lobster) | ???%
+[Gold Carp](http://ffxiclopedia.wikia.com/wiki/Gold_Carp) | ???%
+[Nebimonite](http://ffxiclopedia.wikia.com/wiki/Nebimonite) | ???%
 ??? | ???%
 
- Gil: 
+ Gil:
 * 9-12 (solo)
 * 4 (in party)
 
-How to find: 
+How to find:
 She is located close to the city gates.
-* West Ronfaure < I-7 > 
+* West Ronfaure < I-7 >
 * East Ronfaure  < G-7 >
 * North Gustaberg < L-7 >
 * South Gustaberg < J-8 >
 * West Sarutabaruta < J-8 >
-* East Sarutabaruta < H-12 > 
+* East Sarutabaruta < H-12 >
 
-Tips: 
-* This is a seasonal event NM. This means that the NM will not always be available. 
-* Respawn time is fast. About 5 - 6 minutes. 
+Tips:
+* This is a seasonal event NM. This means that the NM will not always be available.
+* Respawn time is fast. About 5 - 6 minutes.
 * WS Use:  Circle Blade, Dimensional Death
 * ~ 650 HP
 

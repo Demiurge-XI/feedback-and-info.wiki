@@ -2,19 +2,19 @@
 
 This list enables you to see the intended names of custom MOBs and NPCs that would otherwise Display as "NPC" in game. It requires the Renamer Addon and installation instructions are in provided there. To use our renamer list, simply place it in the addons list directory after installation.
 
-## Getting Started 
+## Getting Started
 Your first stop: https://github.com/TeoTwawki/renamer
 
-#### Need Help setting it up? 
+#### Need Help setting it up?
 * Ashita users, click **[here](https://github.com/TeoTwawki/renamer/blob/master/ashita/ReadMe.txt)** for instructions
 * Windower users, click **[here](https://github.com/TeoTwawki/renamer/blob/master/windower/Addons/renamer/ReadMe.txt)** for instructions
-* If you need help with the Add-on installation please come chat with us in Discord so we can help. 
+* If you need help with the Add-on installation please come chat with us in Discord so we can help.
 
 ### Where is the most recent Demiurge NPC List?
-The updated list is located: https://github.com/Demiurge-DSP/feedback-and-info/tree/master/Renamer%20List Make sure you update the list if you are seeing NPCs and your client is up to date already. **Make sure you save it as a .lua file not a .txt file, or renamer won't see it!**
+The updated list is located: https://github.com/Demiurge-XI/feedback-and-info/tree/master/Renamer%20List Make sure you update the list if you are seeing NPCs and your client is up to date already. **Make sure you save it as a .lua file not a .txt file, or renamer won't see it!**
 
 ### How do I use it?
-Renamer is an add-on.  So like other add-ons, you'll need to make sure to enable them once you are logged in. 
+Renamer is an add-on.  So like other add-ons, you'll need to make sure to enable them once you are logged in.
 ```
 /addon load renamer
 ```
@@ -24,7 +24,7 @@ And then load the list with:
 ```
 **Both** lines can be added to your startup like any other add-on.
 
-### Windower Example: 
+### Windower Example:
 
 ![Windower console command "renamer load demiurge"](https://snag.gy/8tLhVm.jpg)
 

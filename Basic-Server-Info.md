@@ -11,7 +11,7 @@
 ### Major settings and config options changed from defaults:
 * subjob to mainjob ratio of 2/3 instead of 1/2 (applies to pets and monsters too)
 * Augmented starting rings (1 point in 2 stats)
-  * For more information on the augments [go here](https://github.com/Demiurge-DSP/feedback-and-info/wiki/Player-Guide:--Custom-Items-and-Equipment)
+  * For more information on the augments [go here](https://github.com/Demiurge-XI/feedback-and-info/wiki/Player-Guide:--Custom-Items-and-Equipment)
 * Gobbiebag/Mog Safe/etc 80 slots. All Wardrobes enabled.
 * Double base EXP from monster kills with additional Bonus for EXP chains
 * `exp_loss_level`: 20 (meaning this is the lowest you can delevel to)
