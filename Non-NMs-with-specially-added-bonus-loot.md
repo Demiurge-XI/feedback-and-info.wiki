@@ -2,7 +2,7 @@
 ****
 
 ### Coralline Uragnite 
-**Bibiki Bar**
+**Bibiki Bay**
 
 LV: 30-33
 
