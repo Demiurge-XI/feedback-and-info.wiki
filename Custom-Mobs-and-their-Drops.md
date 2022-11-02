@@ -14,7 +14,7 @@ _Note2: items dropped and the rates at which they drop are subject to future rev
 ***
 
 ### Blizzard Lizard
-**North Gustaberg**
+**Beucedine Glacier**
 
 LV: unknown
 
