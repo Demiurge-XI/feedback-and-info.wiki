@@ -4,7 +4,7 @@ _Note2: items dropped and the rates at which they drop are subject to future rev
 
 ### [HELM NM List](#helm-nm)
 ### [Event NM List](#event-nm)
-### [[Non Custom Mobs List | Non NMs with specially added bonus loot]]
+### [[Non Custom List (bonus drops) | Non NMs with specially added bonus loot]]
 
 
 ***
