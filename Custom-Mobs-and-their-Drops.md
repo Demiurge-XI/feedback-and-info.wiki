@@ -11,8 +11,6 @@ _Note2: items dropped and the rates at which they drop are subject to future rev
 
 # Misc Custom NMs
 
-***
-
 ### Blizzard Lizard
 **Beucedine Glacier**
 
