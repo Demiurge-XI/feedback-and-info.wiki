@@ -174,9 +174,10 @@ Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
 :---------|:---------:|:---------:|:---------:
 Dragon Scale | 8% | n/a | n/a
 Dragon Blood | 6% | n/a | n/a
-Flame Shield | ?% | n/a | n/a
+Flame Shield | unknown | n/a | n/a
 Dragon Talon | 6.5% | 1 | 52%
 Dragon Scale | 6.5% | 1 | 48%
+Dragon Fruit | (Steal) | n/a | n/a
 
 How to find: Timed pop
 
@@ -209,6 +210,7 @@ Dragon Meat (*veal?!*) | 6.5% | 1 | 52%
 2nd Dragon Scale | 6.5% | 1 | 48%
 Dragon Bone | 6.5% | 2 | 10%
 2nd Dragon Talon | 6.5% | 2 | 90%
+Insect Wing | (Steal) | n/a | n/a
 
 How to find:
 
@@ -228,6 +230,7 @@ Dragon Scale | 10% | n/a |
 2nd Dragon Scale | 1% | n/a | n/a
 Dragon Bone | 20% | 1 | 15%
 Dragon Blood | 20% | 1 | 85%
+Hippogryph Feather | (Steal) | n/a | n/a
 
 How to find: Timed pop
 
