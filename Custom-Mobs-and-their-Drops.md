@@ -2,7 +2,7 @@ _Note1: all drop rates are before accounting for Treasure Hunter bonuses. Treasu
 
 _Note2: items dropped and the rates at which they drop are subject to future revision as server population grows._
 
-### [Misc Custom NMs](#Misc Custom NMs)
+### [Misc Custom NMs](#misc-custom-nms)
 ### [HELM NM List](#helm-nm)
 ### [Event NM List](#event-nm)
 ### [[Non Custom List (bonus drops) | Non NMs with specially added bonus loot]]
