@@ -2,10 +2,57 @@ _Note1: all drop rates are before accounting for Treasure Hunter bonuses. Treasu
 
 _Note2: items dropped and the rates at which they drop are subject to future revision as server population grows._
 
+### [Misc Custom NMs](#Misc Custom NMs)
 ### [HELM NM List](#helm-nm)
 ### [Event NM List](#event-nm)
 ### [[Non Custom List (bonus drops) | Non NMs with specially added bonus loot]]
 
+***
+
+# Misc Custom NMs
+
+***
+
+### Blizzard Lizard
+**North Gustaberg**
+
+LV: unknown
+
+Item Name | Drop Chance
+:---------|:---------:
+Scroll of Bind         | unknown
+Scroll of Blizzard II  | unknown
+Scroll of Blizzaga     | unknown
+Scroll of Blizzard III | unknown
+Scroll of Blizzaga II  | unknown
+Scroll of Blizzard IV  | unknown
+Scroll of Blizzaga III | unknown
+Ice Gauntlets          | unknown
+Frost Shield           | unknown
+Ice Trousers           | unknown
+Scroll of Ice Spikes   | 20%
+Clear Bead | (Steal)
+
+***
+
+### Molting Samson
+**North Gustaberg**
+
+LV: unknown
+
+Item Name | Drop Chance
+:---------|:---------:
+Lizard Tail     | 10%
+Lizard Skin     | 5%
+1st Lizard Molt | 10%
+2nd Lizard Molt | 5%
+Samsonian Belt  | unknown
+Tough Belt      | unknown
+White Belt      | unknown
+Club Hammer     | unknown
+Mettle Leggings    | unknown
+Mettle Leggings +1 | unknown
+Red Drop | (Steal)
 
 ***
 
@@ -60,7 +107,6 @@ How to find: Timed spawn near ?-?
 _New Loot item_
 
 The following dropped for me on JAN/17/2019.  I have no idea what drop group this should be placed in.  - Raven
-
 
 
 ***
