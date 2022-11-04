@@ -12,7 +12,7 @@
 
 **Info:**
 * [Maintenance History](https://github.com/Demiurge-XI/feedback-and-info/wiki/Maintenance-History)
-* [Pluggins](https://github.com/Demiurge-XI/feedback-and-info/wiki/Pluggins:--The-Good,-The-Meh-and-Your-Banned)
+* [Plugins](https://github.com/Demiurge-XI/feedback-and-info/wiki/Pluggins:--The-Good,-The-Meh-and-Your-Banned)
 * [Crafting](https://github.com/Demiurge-XI/feedback-and-info/wiki/Crafting-Guides)
 * [Found a Bug?](https://github.com/Demiurge-XI/feedback-and-info/wiki/Reporting-bugs)
 
