@@ -17,7 +17,7 @@
 # Specific Mob Drops
 
 ### Coralline Uragnite 
-**Bibiki Bay**
+***Bibiki Bay***
 
 Item Name | Drop Chance
 :---------|:---------:
@@ -27,7 +27,7 @@ Nebimonite   | 5%
 ***
 
 ### Darksteel Golem
-**Ro'Maeve**
+***Ro'Maeve***
 
 Item Name | Drop Chance
 :---------|:---------:
