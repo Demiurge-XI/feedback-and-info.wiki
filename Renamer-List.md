@@ -6,7 +6,6 @@ This list enables you to see the intended names of custom MOBs and NPCs that wou
 Your first stop: https://github.com/TeoTwawki/renamer
 
 #### Need Help setting it up?
-* Ashita v4 users, this is a default addon, and it's now got a gui. load it and click the buttons :smiley: 
 * Ashita v3 users, click **[here](https://github.com/TeoTwawki/renamer-ashita/tree/master/renamer)** for instructions
 * Ashita v4 users, this is a default addon, and it's now got a gui. load it much like v3 and click the buttons :smiley: 
 * Windower users, click **[here](https://github.com/TeoTwawki/renamer-windower/tree/master/renamer)** for instructions
