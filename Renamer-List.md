@@ -6,12 +6,15 @@ This list enables you to see the intended names of custom MOBs and NPCs that wou
 Your first stop: https://github.com/TeoTwawki/renamer
 
 #### Need Help setting it up?
-* Ashita users, click **[here](https://github.com/TeoTwawki/renamer/blob/master/ashita/ReadMe.txt)** for instructions
-* Windower users, click **[here](https://github.com/TeoTwawki/renamer/blob/master/windower/Addons/renamer/ReadMe.txt)** for instructions
+* Ashita v4 users, this is a default addon, and it's now got a gui. load it and click the buttons :smiley: 
+* Ashita v3 users, click **[here](https://github.com/TeoTwawki/renamer-ashita/tree/master/renamer)** for instructions
+* Windower users, click **[here](https://github.com/TeoTwawki/renamer-windower/tree/master/renamer)** for instructions
 * If you need help with the Add-on installation please come chat with us in Discord so we can help.
 
 ### Where is the most recent Demiurge NPC List?
-The updated list is located: https://github.com/Demiurge-XI/feedback-and-info/tree/master/Renamer%20List Make sure you update the list if you are seeing NPCs and your client is up to date already. **Make sure you save it as a .lua file not a .txt file, or renamer won't see it!**
+The updated list is located: https://github.com/Demiurge-XI/feedback-and-info/tree/master/Renamer%20List 
+![image](https://user-images.githubusercontent.com/6871475/200739955-9deb994d-2094-40e7-84b8-7b36a1f547e7.png)
+Make sure you update the list if you are seeing NPCs and your client is up to date already. **Make sure you save it as a .lua file not a .txt file, or renamer won't see it!**
 
 ### How do I use it?
 Renamer is an add-on.  So like other add-ons, you'll need to make sure to enable them once you are logged in.
