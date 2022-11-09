@@ -42,4 +42,6 @@ Now browse into ROM, then into a directory just named the number 0
 
 
 ## ROM/dat Sets
-If you are looking for ROM/dat file sets, please visit [9994.jumpingcrab.com](http://9994.jumpingcrab.com/xi.html) or [tehkrizz.net](http://tehkrizz.net/FFXI/downloads.php)
+If you are looking for ROM/dat file sets, please visit ~~[9994.jumpingcrab.com](http://9994.jumpingcrab.com/xi.html)~~ or [tehkrizz.net](http://tehkrizz.net/FFXI/downloads.php) 
+
+_As of November 8th 2022, the cloud host jumpingcrabs files were on mass deleted files without warning. At present, tehkrizz is now the only place to reliably find romdat sets._
