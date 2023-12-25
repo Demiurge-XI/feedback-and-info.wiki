@@ -2,19 +2,15 @@
 #### Prerequisites
 * An archive opening program, such as [7-zip](http://www.7-zip.org/download.html).
 * MSVC x86 version runtimes - even if your OS is 64bit (if you get errors about a missing DLL, you are missing a runtime) <br> As time goes on and programs get updated, the version required can change: 2015, 2017, etc. <br> Generally searching the error message will tell you which version the program is expecting. <br> Depending on what operating system you use, you may already have a newer version of these runtimes.
-* A compatible version of the loader.<br>One comes with Ashita. If you are a windower user you can either download one separately [here](https://github.com/Demiurge-XI/xiloader/releases/).<br>...Or just use the one from ashita with windower, it'll work.
-* If a fresh install that has never updated, you will need [this patch](https://disk.yandex.com/d/Z4wEvbGClusvKA).
-
-_Todo: cleanup, deprecate old LSB pages<br>_
-If you need help or are looking for installation assistance, please visit the [LSB Client Install Guide](https://wiki.LSBt.info/index.php/Configuring_Your_Client)
+* A compatible version of the loader.<br>One comes with Ashita - this will not work until the Ashita dev updates it. You need LSB's [xiloader](https://github.com/Demiurge-XI/xiloader/releases/).
+* If a fresh install that has never updated, you will need to either sign into the official game first (trial account works) or [this patch](https://disk.yandex.com/d/Z4wEvbGClusvKA).
 
 #### Basic outline of steps include
 * Installing the game from the CDs or the online install file
 * Updating the game files for the first time
-* Preforming the Check Files on FFXI (not PoL) and patching
-* Setting up a way to connect to the server via [Ashita or Windower](https://github.com/Demiurge-XI/feedback-and-info/wiki/Configuring-your-client-launcher-(Ashita-or-Windower))
-* Downloading your copy of the xiloader.
-  * Making sure you have installed the MSVC 2015/2017 x86 version runtimes for the xiloader
+* Preforming the Check Files on FFXI (not POL) and patching
+* Downloading your copy of [xiloader](https://github.com/LandSandBoat/server/wiki/Client-Setup-Windows#4-xiloader)
+* Make sure your profile in Windower or Ashita uses `xiloader.exe`, ***not*** `pol.exe` It is recommended to place xiloader in its own sub folder that is not on your desktop or inside "program files". `C:\xiloader\xiloader.exe` works fine. **See [this link](https://github.com/LandSandBoat/server/wiki/Client-Setup-Windows#6-launcher-configuration) for profile configuration details.**
 
 You may also run into some errors if this is your first time. So make sure you check the [LSB Client Install Guide](https://wiki.LSBt.info/index.php/Configuring_Your_Client#Common_Errors) for the three Dynamic Link Library files listed.  Chances are if Windower or Ashita are not working and you have already used the **r-click** -> **run as admin** steps, you may need the three **.dll** files found in the Common Errors section of the linked page.
 
@@ -44,4 +40,4 @@ Now browse into ROM, then into a directory just named the number 0
 ## ROM/dat Sets
 If you are looking for ROM/dat file sets, please visit ~~[9994.jumpingcrab.com](http://9994.jumpingcrab.com/xi.html)~~ or [tehkrizz.net](http://tehkrizz.net/FFXI/downloads.php) 
 
-_As of November 8th 2022, the cloud host jumpingcrabs files were on mass deleted files without warning. At present, tehkrizz is now the only place to reliably find romdat sets._
+_As of November 8th 2022, the cloud host that jumpingcrabs files were on mass deleted the files without warning. At present, tehkrizz is now the only place to reliably find romdat sets._
