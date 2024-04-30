@@ -21,4 +21,4 @@ _as a result running certain 3rd party tools/addons/plugins may result in player
 * Made everyone start with a subjob, since new people were forgetting to set one.
 * Field/Worker gear set now alters both break rate and "found nothing" rate.
   * This update also adjusted the base rates for these two HELM events.
-* Added notices telling player when they chocobo skill gains points and when their digging rank increases. Exact skill level not shown.
+* Added notices telling player when their chocobo skill gains points and when their digging rank increases. Exact skill level not shown.
