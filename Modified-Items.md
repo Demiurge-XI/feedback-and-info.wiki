@@ -10,7 +10,7 @@ _Note2: A note on "spike" effects:_
 * [[Fortune Fruit]]
 
 ## Modified Equipment
-* [[Set Bonus-Onion Items]]
+* [[Set Bonus-Onion items]]
 * [[Set Bonus-Coarse Items]]
 * [[Field / Worker Attire Set items]]
 ### Armors
