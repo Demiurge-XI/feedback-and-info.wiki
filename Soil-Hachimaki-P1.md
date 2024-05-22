@@ -1,6 +1,6 @@
 ## Original Stats
 Lv. 29 [Head] All Races<br>
-DEF 11 Earth Resistance +2 Lightning Resist +2
+DEF 11 Earth Resistance +2 Lightning Resist +2<br>
 MNK / SAM / NIN
 
 ## Custom Bonus Stats
