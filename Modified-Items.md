@@ -12,7 +12,7 @@ _Note2: A note on "spike" effects:_
 ## Modified Equipment
 * [[Onion Attire Set items]]
 * [[Coarse Attire Set items]]
-* [[Field / Worker Attire Set items]]
+* [[Field|Field or Worker Attire Set items]] / [[Worker Set Attire items|Field or Worker Attire Set items]]
 ### Armors
 * [[Frog Trousers]]
 #### Soil Gi set
