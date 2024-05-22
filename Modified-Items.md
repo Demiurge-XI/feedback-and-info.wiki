@@ -14,4 +14,5 @@ _Note2: A note on "spike" effects:_
 * [[Set Bonus: Coarse Gauntlets + Coarse Leggings + Coarse Boomerang]]
 * [[Field/Worker Attire Set items]]
 * [[Frog Trousers]]
+* [[Wild Cudgel]]
 
