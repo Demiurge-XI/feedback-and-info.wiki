@@ -8,5 +8,7 @@ DRG / SMN / BLU / COR / PUP / DNC / RUN<br>
 
 ## Custom Bonus Stats
 
-Hidden Effect:
-Deluge Spikes (power: 20, activation rate: 20%)
+Hidden Effect:<br>
+Deluge Spikes<br>
+Spikes damage +20<br>
+Spikes change +20%<br>
