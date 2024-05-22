@@ -8,6 +8,6 @@ _Note1: The original effects are still given, the custom effects are an addition
 ## Modified Equipment
 * [[Set Bonus: Onion Cap + Onion Harness + Any Onion Weapons]]
 * [[Set Bonus: Coarse Gauntlets + Coarse Leggings + Coarse Boomerang]]
-* [[Set Bonus: Field/Worker Attire Set]]
+* [[Field/Worker Attire Set items]]
 * [[Frog Trousers]]
 
