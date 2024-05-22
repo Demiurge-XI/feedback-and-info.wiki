@@ -6,8 +6,8 @@ _Note1: The original effects are still given, the custom effects are an addition
 * [[Fortune Fruit]]
 
 ## Modified Equipment
-* [[Frog Trousers]]
 * [[Set Bonus: Onion Cap + Onion Harness + Any Onion Weapons]]
+* [[Frog Trousers]]
 * [[item name here]]
 * [[item name here]]
 
