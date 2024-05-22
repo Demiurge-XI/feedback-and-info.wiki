@@ -19,4 +19,5 @@ _Note2: A note on "spike" effects:_
 ### Weapons
 * [[Wild Cudgel]]
 * [[Frost Shield]]
+* [[Marine Shield]]
 
