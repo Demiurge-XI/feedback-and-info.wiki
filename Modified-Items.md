@@ -14,6 +14,7 @@ _Note2: A note on "spike" effects:_
 * [[Coarse Attire Set items]]
 * [[Field|Field or Worker Attire Set items]] / [[Worker Set Attire items|Field or Worker Attire Set items]]
 ### Armors
+* [[Fungus Hat]]
 * [[Frog Trousers]]
 #### Soil Gi set
 * [[Soil Hachimaki]] / [[+1|Soil Hachimaki P1]]
