@@ -13,6 +13,8 @@ _Note2: A note on "spike" effects:_
 * [[Set Bonus: Onion Cap + Onion Harness + Any Onion Weapons]]
 * [[Set Bonus: Coarse Gauntlets + Coarse Leggings + Coarse Boomerang]]
 * [[Field/Worker Attire Set items]]
+### Armors
 * [[Frog Trousers]]
+### Weapons
 * [[Wild Cudgel]]
 
