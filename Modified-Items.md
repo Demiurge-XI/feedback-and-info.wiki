@@ -16,11 +16,11 @@ _Note2: A note on "spike" effects:_
 ### Armors
 * [[Frog Trousers]]
 #### Soil Gi set
-* [[Soil Hachimaki]] \ [[+1|Soil Hachimaki +1]]
-* [[Soil Gi]] \ [[+1|Soil Gi +1]]
-* [[Soil Tekko]] \ [[+1|Soil Tekko +1]]
-* [[Soil Sitibaki]] \ [[+1|Soil Sitibaki +1]]
-* [[Soil Kyahan]] \ [[+1|Soil Kyahan +1]]
+* [[Soil Hachimaki]] \ [[+1|Soil Hachimaki P1]]
+* [[Soil Gi]] \ [[+1|Soil Gi P1]]
+* [[Soil Tekko]] \ [[+1|Soil Tekko P1]]
+* [[Soil Sitibaki]] \ [[+1|Soil Sitibaki P1]]
+* [[Soil Kyahan]] \ [[+1|Soil Kyahan P1]]
 
 ### Weapons
 * [[Wild Cudgel]]
