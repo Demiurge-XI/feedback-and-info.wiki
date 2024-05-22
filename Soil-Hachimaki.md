@@ -8,5 +8,5 @@ MNK / SAM / NIN
 
 Hidden Effect:<br>
 Clod spikes<br>
-Spikes damage +6<br>
-Spikes chance +9%<br>
+Spikes damage +5<br>
+Spikes chance +8%<br>
