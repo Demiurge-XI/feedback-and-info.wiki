@@ -1,5 +1,6 @@
 ## Original Stats
 
+### Marine Shield
 Lv. 1 [Shield] All Races<br>
 DEF 1 VIT +1 AGI +1 Water Resist +1<br>
 WAR / RDM / PLD / BST / SAM
