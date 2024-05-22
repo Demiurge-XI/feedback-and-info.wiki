@@ -1,4 +1,4 @@
-All items must be equipped to gain effect!
+The more items you have equipped, the greater the powers of the custom effect(s)!
 
-Custom effects:<br>
+Custom effect(s):<br>
 Alters both break rate and "found nothing" rate.
