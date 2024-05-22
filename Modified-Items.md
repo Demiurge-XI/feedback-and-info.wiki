@@ -7,7 +7,7 @@ _Note1: The original effects are still given, the custom effects are an addition
 
 ## Modified Equipment
 * [[Frog Trousers]]
-* [[item name here]]
+* [[Set Bonus: Onion Cap + Onion Harness + Any Onion Weapons]]
 * [[item name here]]
 * [[item name here]]
 
