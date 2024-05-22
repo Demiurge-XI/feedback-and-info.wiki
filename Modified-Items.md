@@ -20,4 +20,4 @@ _Note2: A note on "spike" effects:_
 * [[Wild Cudgel]]
 * [[Frost Shield]]
 * [[Marine Shield]]
-
+* [[Tropical Shield]]
