@@ -11,7 +11,7 @@ _Note2: A note on "spike" effects:_
 
 ## Modified Equipment
 * [[Set Bonus: Onion Cap + Onion Harness + Any Onion Weapons]]
-* [[Set Bonus: Coarse Gauntlets + Coarse Leggings + Coarse Boomerang]]
+* [[Set Bonus: Coarse Items]]
 * [[Field/Worker Attire Set items]]
 ### Armors
 * [[Frog Trousers]]
