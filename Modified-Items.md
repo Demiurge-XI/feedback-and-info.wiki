@@ -1,4 +1,8 @@
-_Note1: The original effects are still given, the custom effects are an additional bonus on top of them unless explicitly stated otherwise._  
+_Note1: The original effects are still given, the custom effects are an additional bonus on top of them unless explicitly stated otherwise._ <br>
+_Note2: A note on "spike" effects:_
+* Wind (Gale, Breeze) Spikes = Wind damage and Defense down on enemy
+* Earth (Clod, Dirt) spikes = Earth damage and either Evasion down or Slow on enemy
+* Water (Deluge, Bubble) Spikes = Water damage and either Attack down or Poison on enemy
 
 ## Modified Food items
 * [[Ambrosia]]
