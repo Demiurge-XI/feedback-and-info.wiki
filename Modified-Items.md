@@ -15,7 +15,13 @@ _Note2: A note on "spike" effects:_
 * [[Field/Worker Attire Set items]]
 ### Armors
 * [[Frog Trousers]]
-* [[Frog Trousers]]
+#### Soil Gi set
+* [[Soil Hachimaki]] \ [[+1|Soil Hachimaki +1]]
+* [[Soil Gi]] \ [[+1|Soil Gi +1]]
+* [[Soil Tekko]] \ [[+1|Soil Tekko +1]]
+* [[Soil Sitibaki]] \ [[+1|Soil Sitibaki +1]]
+* [[Soil Kyahan]] \ [[+1|Soil Kyahan +1]]
+
 ### Weapons
 * [[Wild Cudgel]]
 * [[Frost Shield]]
