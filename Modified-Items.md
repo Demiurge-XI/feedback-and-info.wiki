@@ -15,6 +15,8 @@ _Note2: A note on "spike" effects:_
 * [[Field/Worker Attire Set items]]
 ### Armors
 * [[Frog Trousers]]
+* [[Frog Trousers]]
 ### Weapons
 * [[Wild Cudgel]]
+* [[Frost Shield]]
 
