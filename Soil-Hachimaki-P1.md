@@ -2,7 +2,7 @@
 
 ### Soil Hachimaki +1
 Lv. 29 [Head] All Races<br>
-DEF 11 Earth Resistance +2 Lightning Resist +2<br>
+DEF 11 Earth Resist +2 Lightning Resist +2<br>
 MNK / SAM / NIN
 
 ## Custom Bonus Stats
