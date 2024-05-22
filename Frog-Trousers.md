@@ -1,5 +1,6 @@
 ## Original Stats
 
+### Frog Trousers
 Rare Exclusive<br>
 Lv. 42 [Legs] All Races<br>
 DEF 19, HP -5, MP +20, Water Resist +7<br>
