@@ -7,5 +7,6 @@ _Note1: The original effects are still given, the custom effects are an addition
 **Stock effects before custom:**  
 Regen  
 Refresh  
+
 **Custom additions to the above:**  
 Regain  
