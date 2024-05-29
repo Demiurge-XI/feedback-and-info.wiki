@@ -4,9 +4,8 @@ _Note1: The original effects are still given, the custom effects are an addition
 ***  
 
 ### Amrita  
-**Custom additions to the above:**  
+**Stock effects before custom:**  
 Regen  
 Refresh  
-
-##### Custom:  
+**Custom additions to the above:**  
 Regain  
