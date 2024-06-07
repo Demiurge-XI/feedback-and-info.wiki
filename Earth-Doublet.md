@@ -9,7 +9,7 @@ RUN
 
 ## Custom Bonus Stats
 
-### Hidden Effect:
+### Hidden Effect(s):
 Clod spikes<br>
 Spikes damage +12<br>
 Spikes chance +24%
