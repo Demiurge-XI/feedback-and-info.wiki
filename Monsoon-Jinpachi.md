@@ -9,7 +9,7 @@ Evasion +8 (when Rainy weather / effect of Rainstorm)<br>
 
 ## Custom Bonus Stats
 
-### Hidden Effect:
+### Hidden Effect(s):
 Deluge spikes<br>
 Spikes damage +12<br>
 Spikes chance +24%
