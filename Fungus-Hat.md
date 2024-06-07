@@ -10,7 +10,7 @@ GEO / RUN
 
 ## Custom Bonus Stats
 
-### Hidden Effect:
+### Hidden Effect(s):
 Dark affinity accuracy +10<br>
 Water affinity damage +5%<br>
 Fire affinity damage -5%<br>
@@ -18,7 +18,7 @@ Deluge spikes<br>
 Spikes damage +1<br>
 Spikes chance +5%<br>
 
-### Latent Effect:
+### Latent Effect(s):
 Deluge Spikes damage +5 (when under the effect of **Regen**)<br>
 Deluge Spikes chance +5% (when under the effect of **Regen**)<br><br>
 Deluge Spikes damage +5 (when under the effect of **Refresh**)<br>
