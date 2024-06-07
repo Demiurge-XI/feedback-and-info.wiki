@@ -9,6 +9,6 @@ RNG / SMN / BLU / PUP / SCH / GEO / RUN<br>
 
 ## Custom Bonus Stats
 
-Hidden Effect:<br>
+Hidden Effect(s):<br>
 Crit Hit Rate +5<br>
 Crit DMG +5
