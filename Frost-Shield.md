@@ -8,7 +8,7 @@ SAM<br>
 
 ## Custom Bonus Stats
 
-Hidden Effect:<br>
+Hidden Effect(s):<br>
 Ice spikes<br>
 Spikes damage +6<br>
 Spikes chance +21%<br>
