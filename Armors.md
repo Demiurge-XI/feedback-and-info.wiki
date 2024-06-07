@@ -16,6 +16,7 @@
 
 
 ### Feet
+* [[Stumbling Sandals]] 
 
 
 ## Accessory Slots
@@ -23,7 +24,7 @@
 
 
 
-###Neck
+### Neck
 
 
 
