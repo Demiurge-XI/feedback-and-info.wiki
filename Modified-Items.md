@@ -10,10 +10,11 @@ _Note2: A note on "spike" effects:_
 * [[Fortune Fruit]]
 
 ## Modified Equipment
-* [[Onion Attire Set items]]
-* [[Coarse Attire Set items]]
-* [[Field|Field and Worker Attire Set items]] / [[Worker Set Attire items|Field and Worker Attire Set items]]
+### [[Weapons]]
+
 ### [[Armors]]
+
+### [[Armor Sets]]
 
 #### Soil Gi set
 * [[Soil Hachimaki]] / [[+1|Soil Hachimaki P1]]
@@ -21,5 +22,3 @@ _Note2: A note on "spike" effects:_
 * [[Soil Tekko]] / [[+1|Soil Tekko P1]]
 * [[Soil Sitibaki]] / [[+1|Soil Sitibaki P1]]
 * [[Soil Kyahan]] / [[+1|Soil Kyahan P1]]
-
-### [[Weapons]]
