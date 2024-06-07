@@ -3,10 +3,11 @@
 * [[Kirin's Pole]]
 
 ### Off-Hand
+* [[Airy Buckler]]
 * [[Frost Shield]]
 * [[Marine Shield]]
 * [[Tropical Shield]]
-* [[Airy Buckler]]
+
 
 ### Ranged
 
