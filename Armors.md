@@ -1,4 +1,4 @@
-## Main Armor Slots
+## Armor Slots
 ### Head
 * [[Electrum Hairpin]]
 * [[Fungus Hat]]
