@@ -9,7 +9,7 @@ SAM / DRG / BLU / RUN
 
 ## Custom Bonus Stats
 
-### Latent Effect:
+### Latent Effect(s):
 STR+1  (when TP over 100)<br>
 STR+2  (when TP over 150)<br>
 STR+3  (when TP over 250)<br>
