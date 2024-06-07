@@ -6,5 +6,5 @@ DMG 7, Delay 264, HP +20, MP -20
 
 ## Custom Bonus Stats
 
-### Hidden Effect(s)
+### Hidden Effect(s):
 Occasionally attacks twice
