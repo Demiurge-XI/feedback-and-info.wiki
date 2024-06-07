@@ -9,7 +9,7 @@ GEO / RUN
 
 ## Custom Bonus Stats
 
-### Hidden Effect:
-Blaze spikes
-Spikes damage +25
+### Hidden Effect(s):
+Blaze spikes<br>
+Spikes damage +25<br>
 Spikes chance +25%
