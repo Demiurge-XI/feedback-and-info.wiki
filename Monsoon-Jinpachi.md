@@ -1,6 +1,6 @@
 ## Original Stats
 
-### Marine Hat
+### Monsoon Jinpachi
 Lv. 53 [Head] All Races<br>
 DEF 18<br>
 Latent Effect: Evasion +8 (when Rainy weather / effect of Rainstorm)<br>
