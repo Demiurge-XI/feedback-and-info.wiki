@@ -9,7 +9,7 @@ GEO / RUN
 
 ## Custom Bonus Stats
 
-### Hidden Effect:
+### Hidden Effect(s):
 Ice spikes<br>
 Spikes damage +20<br>
 Spikes chance +30%
