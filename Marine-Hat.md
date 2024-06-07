@@ -9,7 +9,7 @@ GEO / RUN
 
 ## Custom Bonus Stats
 
-### Hidden Effect:
+### Hidden Effect(s):
 Deluge spikes<br>
 Spikes damage +6<br>
 Spikes chance +12%<br>
