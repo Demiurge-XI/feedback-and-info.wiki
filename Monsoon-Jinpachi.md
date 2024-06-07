@@ -3,8 +3,9 @@
 ### Monsoon Jinpachi
 Lv. 53 [Head] All Races<br>
 DEF 18<br>
-Latent Effect: Evasion +8 (when Rainy weather / effect of Rainstorm)<br>
-MNK / SAM / NIN
+MNK / SAM / NIN<br>
+Latent Effect:<br>
+Evasion +8 (when Rainy weather / effect of Rainstorm)<br>
 
 ## Custom Bonus Stats
 
