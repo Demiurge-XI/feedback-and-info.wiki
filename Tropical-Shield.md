@@ -8,7 +8,7 @@ SAM<br>
 
 ## Custom Bonus Stats
 
-Hidden Effect:<br>
+Hidden Effect(s):<br>
 Gale spikes<br>
 Spikes damage +11<br>
 Spikes chance +21%
