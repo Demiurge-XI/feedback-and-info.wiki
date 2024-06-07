@@ -7,7 +7,7 @@ WAR / RDM / PLD / BST / SAM
 
 ## Custom Bonus Stats
 
-Hidden Effect:<br>
+Hidden Effect(s):<br>
 Deluge spikes<br>
 Spikes damage +6<br>
 Spikes chance +21%
