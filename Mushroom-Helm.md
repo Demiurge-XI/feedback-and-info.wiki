@@ -4,11 +4,11 @@
 Rare Exclusive<br>
 Lv. 62 [Head] All Races<br>
 DEF 18, INT +2, MND +2, Water Resist +7, Dark Resist +7<br>
-Latent Effect:<br>
-Regen +1 (when on **Watersdays** and **Darksdays**)<br>
 MNK / WHM / BLM / RDM / THF / DRK /<br>
 BRD / RNG / SMN / BLU / COR / PUP / DNC / SCH /<br>
-GEO / RUN
+GEO / RUN<br>
+Latent Effect:<br>
+Regen +1 (on **Watersday** and **Darksday**)
 
 ## Custom Bonus Stats
 
