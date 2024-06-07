@@ -7,5 +7,5 @@ HP -10, MP +25<br>
 
 ## Custom Bonus Stats
 
-Latent Effect:<br>
+Latent Effect(s):<br>
 Refresh +1  (when under 33% MP)
