@@ -23,8 +23,4 @@ _Note2: A note on "spike" effects:_
 * [[Soil Sitibaki]] / [[+1|Soil Sitibaki P1]]
 * [[Soil Kyahan]] / [[+1|Soil Kyahan P1]]
 
-### Weapons
-* [[Wild Cudgel]]
-* [[Frost Shield]]
-* [[Marine Shield]]
-* [[Tropical Shield]]
+### [[Weapons]]
