@@ -29,7 +29,7 @@ Ice Gauntlets          | unknown
 Frost Shield           | unknown
 Ice Trousers           | unknown
 Scroll of Ice Spikes   | 20%
-Clear Bead | (Steal)
+Clear Bead | Steal
 
 ***
 
@@ -50,7 +50,7 @@ White Belt      | unknown
 Club Hammer     | unknown
 Mettle Leggings    | unknown
 Mettle Leggings +1 | unknown
-Red Drop | (Steal)
+Red Drop | Steal
 
 ***
 
@@ -64,7 +64,7 @@ Item Name | Drop Chance
 Dryad Root | 26%
 Mistletoe | 20%
 Puffball | 5%
-Pine Nuts | (Steal)
+Pine Nuts | Steal
 
 How to find: Timed pop.
 
@@ -81,7 +81,7 @@ Agaricus | 100% | - | 100%
 [Rearguard Mantle](http://ffxiclopedia.wikia.com/wiki/Rearguard_Mantle) | 10% | 1 | 12.5%
 [Agile Mantle](http://ffxiclopedia.wikia.com/wiki/Agile_Mantle) | 10% | 1 | 22.5%
 [Earth Mantle](http://ffxiclopedia.wikia.com/wiki/Earth_Mantle) | 10% | 1 | 65%
-Sobbing Fungus | - | - | (Steal)
+Sobbing Fungus | - | - | Steal
 
 How to find: Lottery off Talking Tree
 
@@ -98,7 +98,7 @@ Item Name | Drop Chance (of group) | Drop Group | Chance within Drop Group
 [Raise Rod](https://ffxiclopedia.fandom.com/wiki/Raise_Rod)  | 12% | 1 | 55%
 [Chanter's Staff](https://ffxiclopedia.fandom.com/wiki/Chanter%27s_Staff)  | 7.5% | 2 | 45%
 [Earth Wand](https://ffxiclopedia.fandom.com/wiki/Earth_Wand)  | 7.5% | 2 | 55%
-Silver Beastcoin | - | - | (Steal)
+Silver Beastcoin | - | - | Steal
 
 How to find: Timed spawn near ?-?
 
@@ -177,7 +177,7 @@ Dragon Blood | 6% | n/a | n/a
 Flame Shield | unknown | n/a | n/a
 Dragon Talon | 6.5% | 1 | 52%
 Dragon Scale | 6.5% | 1 | 48%
-Dragon Fruit | (Steal) | n/a | n/a
+Dragon Fruit | Steal | n/a | n/a
 
 How to find: Timed pop
 
@@ -210,7 +210,7 @@ Dragon Meat (*veal?!*) | 6.5% | 1 | 52%
 2nd Dragon Scale | 6.5% | 1 | 48%
 Dragon Bone | 6.5% | 2 | 10%
 2nd Dragon Talon | 6.5% | 2 | 90%
-Insect Wing | (Steal) | n/a | n/a
+Insect Wing | Steal | n/a | n/a
 
 How to find:
 
@@ -230,7 +230,7 @@ Dragon Scale | 10% | n/a |
 2nd Dragon Scale | 1% | n/a | n/a
 Dragon Bone | 20% | 1 | 15%
 Dragon Blood | 20% | 1 | 85%
-Hippogryph Feather | (Steal) | n/a | n/a
+Hippogryph Feather | Steal | n/a | n/a
 
 How to find: Timed pop
 
@@ -264,18 +264,19 @@ How to find: ???
 
 # HELM NM
 
-HELM or **H**arvesting, **E**xcavating, **L**ogging, **M**ining as it's also known has been customized to allow you to Harvest, Excavate, Log, or Mine up creatures and attack you for ruining their home or burrow.  **You evil person you!**
+HELM or <u>**H**</u>arvesting, <u>**E**</u>xcavating, <u>**L**</u>ogging, <u>**M**</u>ining as it's also known has been customized to allow you to Harvest, Excavate, Log, or Mine up creatures and attack you for ruining their home or burrow.  **You evil person you!**
 
-## What you should know.
+## What You Should Know
 
 Drops:
 * Several uncommon items as a common drop
 * A few rare items at a medium rate
 * A couple low rare special items (like the gear)
   * For a list of gear with augments please check out [this link](https://github.com/Demiurge-XI/feedback-and-info/wiki/Player-Guide:--Custom-Items-and-Equipment#helm-nm-drops)
-* A few normally not even obtainable helm items at a better rate than you'd get helming for it
+* A few normally not even obtainable HELM items at a better rate than you'd get helming for it
 
 Other:
+* There is [[beneficial armor|Field and Worker Attire Set items]] for this!
 * HELM NM's all spawn as a level relative to the highest level member of your party, and their abilities vary by level range
 * Remember the person who used it is the "owner" of the resource node. This means that is who the NM will initially target and who any resulting treasure chests will belong to.
 
@@ -320,7 +321,7 @@ Other:
 **Spawn Method**: Logging <br />
 **Mob Type**: Red Bat <br />
 **Discovered By**: <br />
-**Two Hour**: Meikyo SUishi
+**Two Hour**: Meikyo Suishi
 
 | Item Name | Drop Chance |
 | --------- | ----------- |
