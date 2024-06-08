@@ -112,7 +112,7 @@ The following dropped for me on JAN/17/2019.  I have no idea what drop group thi
 ### Tooth Fairy
 **North Gustaberg** <br>
 **LV**: ??? <br>
-**How to find**: Trade Teeth to her creepy alter (made of teeth) a.k.a  the ??? point @  <**F-7**>
+**How to find**: Trade Teeth to her creepy altar (made of teeth) a.k.a  the ??? point @  <**F-7**>
 * 12 x [Sheep Teeth](https://ffxiclopedia.fandom.com/wiki/Sheep_Tooth) has been confirmed as a worthy sacrifice.
 * Other "teeth"/"tooth" items may work. Chronos Tooth from Dynamis has been confirmed to work.
 
