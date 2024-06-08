@@ -1,8 +1,8 @@
 **Getting Started:**<br>
-* [Demiurge Server Home](http://demiurge.pw) <br>
-* [Demiurge Wiki Home](https://github.com/Demiurge-XI/feedback-and-info/wiki) <br>
-* [Discord Channel](https://discord.gg/SSU3HMq) <br>
-* [Server Rules](https://github.com/Demiurge-XI/feedback-and-info/wiki/Server-Rules) <br>
+* [Demiurge Server Home](http://demiurge.pw)
+* [Demiurge Wiki Home](https://github.com/Demiurge-XI/feedback-and-info/wiki)
+* [Discord Channel](https://discord.gg/SSU3HMq)
+* [Server Rules](https://github.com/Demiurge-XI/feedback-and-info/wiki/Server-Rules)
 * [Server Features](https://github.com/Demiurge-XI/feedback-and-info/wiki/Record-of-Server-Modifications)
 
 **Set Up Guides:**
