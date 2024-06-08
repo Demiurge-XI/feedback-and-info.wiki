@@ -3,7 +3,6 @@
 * [[Electrum Hairpin]]
 * [[Fungus Hat]]
 * [[Marine Hat]]
-* [[Monsoon Jinpachi]]
 * [[Mushroom Helm]]
 
 ### Body
@@ -15,7 +14,6 @@
 
 ### Hands
 * [[Coral Bangles]] / [[Merman's Bangles]]
-* [[Monsoon Tekko]]
 * [[Toad Mittens]]
 
 
@@ -26,7 +24,6 @@
 
 ### Feet
 * [[Air Solea]] / [[+1|Air Solea P1]]
-* [[Monsoon Kyahan]]
 * [[Stumbling Sandals]]
 * [[Winged Boots]] / [[+1|Winged Boots P1]] 
 
