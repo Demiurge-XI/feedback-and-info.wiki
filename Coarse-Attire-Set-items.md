@@ -18,5 +18,5 @@ STR +3<br>
 VIT +3<br>
 AGI -3<br>
 Attack +15<br>
-Attack +10%
+Attack +15%
 
