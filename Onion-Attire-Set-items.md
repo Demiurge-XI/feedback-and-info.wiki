@@ -6,7 +6,7 @@ The more items you have equipped (minimum 2), the greater the powers of the cust
 * Any Onion Weapons (including dual-wielded Onion weapons)
 
 ### Custom set bonus effect(s):
-#### Any <u>TWO</u> Onion Armors/Weapons:
+#### Any <u>TWO</u> Onion Attire Set Items:
 STR +5<br>
 DEX +5<br>
 VIT +5<br>
@@ -19,7 +19,7 @@ Attack +1<br>
 Defense +1%<br>
 Attack +1%
 
-#### Any <u>THREE</u> Onion Armors/Weapons:
+#### Any <u>THREE</u> Onion Attire Set Items:
 STR +6<br>
 DEX +6<br>
 VIT +6<br>
@@ -32,7 +32,7 @@ Attack +6<br>
 Defense +6%<br>
 Attack +6%
 
-#### Any <u>FOUR</u> Onion Armors/Weapons:
+#### Any <u>FOUR</u> Onion Attire Set Items:
 STR +7<br>
 DEX +7<br>
 VIT +7<br>
