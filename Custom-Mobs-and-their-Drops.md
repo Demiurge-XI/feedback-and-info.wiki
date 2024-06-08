@@ -138,7 +138,7 @@ A bottled Pixie | 100%
 **LV**: ??? <br>
 **How to find**: Trade A bottled Pixie to a rainbow-colored turd a.k.a  the ??? point @ approx. <**K-9**>
 * Bottle the Tooth Fairy to sacrifice it to a Unicorn.  _Obviously, right?_
-  * haha funny - if you check before the game informs you a fairy tail creature would recognize what the substance on the ground is. The fairy calls you a dummy for not knowing, and then makes her escape while you deal with the NM.
+  * haha funny - if you check before the game informs you a fairy tale creature would recognize what the substance on the ground is. The fairy calls you a dummy for not knowing, and then makes her escape while you deal with the NM.
 
 **The real reason why you came looking**:
 
@@ -166,7 +166,7 @@ Behemoth Hide | ???%
 ***
 
 ### Fire Dwagon
-**Riverne Site A**
+**Riwerne Site A (not the actual spelling of this zone!)**
 
 LV: 47-49
 
@@ -219,7 +219,7 @@ How to find:
 ***
 
 ### Earth Dwagon
-**Riverne Site B**
+**Riwerne Site B (not the actual spelling of this zone!)**
 
 LV: 57-59
 
