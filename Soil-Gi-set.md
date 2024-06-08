@@ -12,14 +12,18 @@
 ### HQ Original Stats Summary 
 * DEF +62<br>
 * Earth Resist +10<br>
-* Lightning Resist +10
+* Lightning Resist +10<br><br>
 
 ### NQ Custom Stats Summary
+
+### Hidden Effect:
 * Clod spikes
 * Spikes damage +25
 * Spikes chance +40%
 
 ### HQ Custom Stats Summary
+
+### Hidden Effect:
 * Clod spikes
 * Spikes damage +30
 * Spikes chance +45%
