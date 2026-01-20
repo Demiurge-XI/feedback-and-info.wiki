@@ -62,9 +62,10 @@ You can download the latest Windower client from [this link.](http://update.wind
     <height>720</height>
     <uiscale>1</uiscale>
     <args>--server xi.demiurge.fun</args>
-    <executable>path\to\xiloader.exe</executable>
+    <executable>X:\path\to\xiloader.exe</executable>
   </profile>
 ```
+Where `X:\path\to\xiloader.exe` is wherever you placed xiloader, for example `C:\xiloader\xiloader.exe`. Some people rename it to pol.exe, but it does **not** need to be in your FFXI directory.
 
 ### Troubleshooting
 
