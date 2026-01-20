@@ -24,7 +24,7 @@ You can download the Ashita 3 client from [this link.](http://git.ashita.atom0s.
 1. Click on the + icon at the bottom of the loaded Ashita window.
 2. Click on the gear icon to the left to access the configuration settings.
 3. Name the configuration something like Demiurge, or something that will help you remember what you are connecting to.
-4. The file setting should be **.\\ffxi-bootmod\\pol.exe**
+4. The file setting should be pointed to your xiloader.exe <br>(some people rename this to pol.exe, but it does NOT need to be in place of your original pol.exe)
 5. The Command settings should be **--server xi.demiurge.fun**
 6. Leave the script setting alone.
 7. The checkboxes can be left unchecked
