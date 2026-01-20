@@ -25,7 +25,7 @@ You can download the Ashita 3 client from [this link.](http://git.ashita.atom0s.
 2. Click on the gear icon to the left to access the configuration settings.
 3. Name the configuration something like Demiurge, or something that will help you remember what you are connecting to.
 4. The file setting should be **.\\ffxi-bootmod\\pol.exe**
-5. The Command settings should be **--server demiurge.pw**
+5. The Command settings should be **--server xi.demiurge.fun**
 6. Leave the script setting alone.
 7. The checkboxes can be left unchecked
 8. At the bottom locate the checkmark at the borrom to safe your settings.
@@ -61,7 +61,7 @@ You can download the latest Windower client from [this link.](http://update.wind
     <width>1280</width>
     <height>720</height>
     <uiscale>1</uiscale>
-    <args>--server demiurge.pw</args>
+    <args>--server xi.demiurge.fun</args>
     <executable>..\..\xiloader\pol.exe</executable>
   </profile>
 ```
