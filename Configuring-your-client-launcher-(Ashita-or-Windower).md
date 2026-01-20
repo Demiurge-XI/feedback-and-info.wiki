@@ -1,5 +1,10 @@
 If you are looking for how to install or patch the client, please visit [this WIKI page](https://github.com/Demiurge-XI/feedback-and-info/wiki/Client-Installation---Client-Updates).
 
+## xiloader
+- First thing, you absolutely need to get [xiloader](https://github.com/LandSandBoat/xiloader/releases). This is the bootloader required to log in that both ashita and windower will be configured to use.
+
+***
+
 ### Configuring your launcher: [Ashita](https://github.com/Demiurge-XI/feedback-and-info/wiki/Configuring-your-client-launcher-(Ashita-or-Windower)#using-ashita) | [Windower](https://github.com/Demiurge-XI/feedback-and-info/wiki/Configuring-your-client-launcher-(Ashita-or-Windower)#using-windower) | [Custom](https://github.com/Demiurge-XI/feedback-and-info/wiki/Configuring-your-client-launcher-(Ashita-or-Windower)#using-another-servers-custom-launcher)
 
 **Note**: both Ashita and Windower launchers have some pretty cool bells and whistles available to you.  Use _caution in enabling_ these as many of them **will get you banned** as they are basically cheats. Best rule of thumb is, when in doubt, don't do it.
