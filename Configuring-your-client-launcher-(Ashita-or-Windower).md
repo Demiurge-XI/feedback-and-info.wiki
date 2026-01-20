@@ -62,7 +62,7 @@ You can download the latest Windower client from [this link.](http://update.wind
     <height>720</height>
     <uiscale>1</uiscale>
     <args>--server xi.demiurge.fun</args>
-    <executable>..\..\xiloader\pol.exe</executable>
+    <executable>path\to\xiloader.exe</executable>
   </profile>
 ```
 
