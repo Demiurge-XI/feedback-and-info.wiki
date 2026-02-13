@@ -74,7 +74,7 @@ Where `X:\path\to\xiloader.exe` is wherever you placed xiloader, for example `C:
 
 ### Troubleshooting
 
-Please note that the ```<executable>``` location may be different depending on where you installed Windower. So please change path to xiloader to wherever yours is located.
+Please note that the ```<executable>``` location may be different depending on where you installed Windower, so please change `X:\path\to\` to wherever yours is located!
 
 Come join us in [Discord](https://discordapp.com/invite/SSU3HMq) for help.
 
