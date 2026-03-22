@@ -1,5 +1,5 @@
 **Getting Started:**<br>
-* [Demiurge Server Home](http://demiurge.pw)
+* [Demiurge Server Home](http://xi.demiurge.fun)
 * [Demiurge Wiki Home](https://github.com/Demiurge-XI/feedback-and-info/wiki)
 * [Discord Channel](https://discord.gg/SSU3HMq)
 * [Server Rules](https://github.com/Demiurge-XI/feedback-and-info/wiki/Server-Rules)
