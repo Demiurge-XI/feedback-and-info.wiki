@@ -1,5 +1,5 @@
 ## Server address (both game and website):
-* demiurge.pw
+* xi.demiurge.fun
 
 ***
 
